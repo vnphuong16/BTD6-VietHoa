@@ -1,0 +1,400 @@
+E05464	Chuyển Quyền Sở Hữu Đội
+E05465	Chuyển quyền sở hữu cho người chơi mới thất bại
+E05466	Bạn có chắc muốn chuyển quyền sở hữu Đội cho thành viên này? Không thể hoàn tác!
+E05467	Bạn có chắc muốn rời Đội?
+E05468	Bạn có chắc muốn giải tán Đội?
+E05469	Hãy chuyển quyền sở hữu Đội cho thành viên khác trước khi rời đi
+E05470	Không Tìm Thấy Đội
+E05471	LTTC Khu Vực
+E05472	LTTC Toàn Cầu
+E05473	Hạng 4
+E05474	Hạng 4-10
+E05475	Hạng 11-20
+E05476	Hạng 21-40
+E05477	Hạng 41-60
+E05478	Top 25
+E05479	Top 100
+E05480	Điểm Đã Giảm
+E05481	Lời mời không còn tồn tại
+E05482	Đồng đội đã đặt điểm mới cần vượt!
+E05483	Đội khác đã đặt điểm mới cần vượt!
+E05484	Người chơi này đã ở trong Đội của bạn
+E05485	Điểm Đội
+E05486	Chào mừng tới Lãnh Thổ Tranh Chấp! Cùng Đội hợp sức, chiếm các Ô, đứng đầu bảng xếp hạng và nhận phần thưởng lớn!\\n\\n• Vé Chiếm chỉ bị dùng khi bạn chiếm được Ô. Vé làm mới mỗi 24 giờ.\\n• Vé Chiếm chưa dùng sẽ vào kho Vé chung để thành viên khác trong Đội dùng vào ngày hôm sau. Vé đội không tính vào thứ hạng cá nhân.\\n• Sau khi bị chiếm, điểm của Ô sẽ giảm dần theo thời gian, cho tới khi Ô trở thành trung lập.\\n• Điểm LTTC nhận được khi chiếm Ô và mỗi giờ bạn tiếp tục giữ Ô. Điểm LTTC quyết định thứ hạng cá nhân và Đội trên bảng xếp hạng, nên hãy chiếm Ô thường xuyên nhất có thể!\\n• Ô Biểu Ngữ là Ô khó hơn, cho nhiều Điểm LTTC hơn hẳn.\\n• Ô Cổ Vật cho đội bạn quyền dùng các Tri Thức Cổ Vật mạnh mẽ, giúp bạn khi chiếm Ô. Trang bị Cổ Vật đã chiếm và góp vốn Cổ Vật Sự Kiện cùng Vật Phẩm Hằng Ngày ở Cửa Hàng Cúp Đội.\\n• Tiến trình Ô được lưu mỗi 20 vòng và bạn chỉ có một bản lưu đang chơi dở mỗi lúc.\\n• Đăng ký thi đấu với những người giỏi nhất ở Chế Độ Thi Đấu, hoặc chơi thư giãn ở chế độ Thường. Dù trình độ thế nào, hãy chọn chế độ hợp nhất với đội bạn.
+E05487	Đây là Cửa Hàng Cúp Đội, nơi bạn bình chọn Cổ Vật LTTC đã mở khóa, góp vốn Vật Phẩm Hằng Ngày, Cổ Vật Sự Kiện và Trang Trí Đội.\\n• Vật Phẩm Hằng Ngày có thể mở khóa mỗi ngày trong sự kiện LTTC và khi đã góp đủ vốn thì cả Đội dùng được trong ngày đó.\\n• Cổ Vật Sự Kiện xuất hiện dần trong sự kiện LTTC và khi đã góp đủ vốn thì dùng được tới hết sự kiện. Chúng tách biệt với Cổ Vật mở khóa từ Ô Cổ Vật.\\n• Chiếm Ô Cổ Vật rồi bình chọn các Tri Thức Cổ Vật yêu thích đã mở khóa trong sự kiện. 7 Cổ Vật đứng đầu sẽ có để chọn vào bộ trang bị cuối gồm 4 Cổ Vật.
+E05488	Trung Lập
+E05489	Ô Đã Chiếm:
+E05490	Điểm LTTC đã nhận:
+E05491	Cúp Đội đã nhận:
+E05492	Cổ Vật đã mở khóa:
+E05493	Sự Kiện Đã Kết Thúc
+E05494	Sự kiện tiếp theo sau:
+E05495	Đã Giải Tán
+E05496	Nhận Được
+E05497	Đã Gửi
+E05498	Số Vòng: {0}
+E05499	Cổ Vật
+E05500	Trang Trí Đội
+E05501	Làm mới sau: {0}
+E05502	Vật Phẩm Hằng Ngày
+E05503	Cổ Vật Sự Kiện 1
+E05504	Cổ Vật Sự Kiện 2
+E05505	Cổ Vật Sự Kiện 3
+E05506	Bình Chọn
+E05507	Kho Đồ Trống
+E05508	Đã Chặn
+E05509	Hiện Trạng Thái Trực Tuyến
+E05510	Ẩn
+E05511	Ủng Hộ Nhà Sáng Tạo
+E05512	Ủng hộ nhà sáng tạo Bloons TD 6 yêu thích bằng cách nhập mã nhà sáng tạo của họ ở đây. Mọi giao dịch bạn mua trong game sẽ ủng hộ cả nhà sáng tạo đó lẫn đội ngũ phát triển Ninja Kiwi!
+E05513	Vật Phẩm bị tắt ở chế độ Đua Thời Gian.
+E05514	Đã Góp Vốn
+E05515	Mở khóa sau: {0}
+E05516	Thời gian còn lại: {0}
+E05517	Đã gửi lời mời vào Đội rồi
+E05518	Đã Chiếm!
+E05519	Người chơi này đã tắt lời mời kết bạn
+E05520	Đã Góp Đủ Vốn!
+E05521	Ngay
+E05522	Người Chơi
+E05523	Phần Thưởng Khu Vực
+E05524	Phần Thưởng Toàn Cầu
+E05525	Top 10
+E05526	Top 20
+E05527	Top 40
+E05528	Top 60
+E05529	Top {0}
+E05530	Hạng 5
+E05531	Hạng 6
+E05532	Tên Đội
+E05533	Điểm LTTC
+E05534	Đóng Góp
+E05535	Đóng Góp Cúp
+E05536	Đã bật chế độ mù màu!
+E05537	Đã tắt chế độ mù màu
+E05538	Khu Vực
+E05539	Đang chờ đuổi
+E05540	Paragon Tháp Canh Xanh Lá
+E05541	Paragon Tháp Canh Đỏ
+E05542	Paragon Tháp Canh Xanh Dương
+E05543	Quản Lý Đội
+E05544	Tính năng này không khả dụng vì tài khoản của bạn đã bị đánh dấu. Thông tin thêm tại https://ninja.kiwi/ffgpd7
+E05545	Người chơi sẽ bị đưa khỏi Đội khi Sự Kiện Đội hiện tại kết thúc
+E05546	Đang đăng nhập tài khoản Epic, kiểm tra quyền
+E05547	Đã gửi số lời mời tối đa, vui lòng thử lại sau
+E05548	Không thể vào Đội từ cùng phiên LTTC với lần trước bạn tham gia
+E05549	Bạn đã bị đưa khỏi đội. Hãy tham gia đội khác và thử lại
+E05550	Ô đó không còn truy cập được. Hãy làm mới LTTC và thử lại
+E05551	Ô Đang Giữ
+E05552	Dự Kiến
+E05553	Bạn có chắc muốn hủy yêu cầu?
+E05554	Chơi Chung Tại Chỗ
+E05555	Đã Dùng Vé Đội
+E05556	Đã Dùng Vé Cá Nhân
+E05557	Đã Ẩn Mã Đội
+E05558	Đang có yêu cầu khác chờ xử lý
+E05559	Đang tìm đội để tham gia...
+E05560	Đang vào đội...
+E05561	Đang hủy...
+E05562	Phi Thuyền Hủy Diệt Goliath
+E05563	Một bóng đen bay lượn báo hiệu sự hủy diệt của Bloon.
+E05564	Bạn đã ở trong một Đội.
+E05565	Một Ô Biểu Ngữ của bạn đã bị {0} chiếm. Giành lại ngay!
+E05566	Vào LTTC để tải dữ liệu này
+E05567	Thú Cưng Rồng Adora
+E05568	Rồng Adora
+E05569	Không cần là thánh cũng thấy mỗi trận sẽ vui hơn biết bao với chú Rồng Vàng con này bên cạnh.
+E05570	Thú Cưng Chuồn Chuồn Khỉ Phi Công
+E05571	Chuồn Chuồn Phi Công
+E05572	Chú chuồn chuồn cưng nhanh nhẹn của Khỉ Phi Công bay vo ve quanh đường băng để sẵn sàng đón Phi Công khải hoàn trở về!
+E05573	DDT Nhện
+E05574	DDT Nhện
+E05575	Biến DDT thành con nhện bò lổm ngổm trên đường. Giờ bạn thấy nó... giờ thì Thua Cuộc! Đồ Sưu Tầm Có Thời Hạn!
+E05576	Biểu Cảm Thở Dài Psi
+E05577	Thở Dài Psi
+E05578	Tiếng Thở Dài này sẽ truyền bằng thần giao cách cảm sự pha trộn tinh tế giữa thất vọng, bực bội và cam chịu. Bọn này thấy bạn rồi đấy Người Chơi 3.
+E05579	Biểu Ngữ Hồ Sơ Đại Tôn Sư Ninja
+E05580	Biểu Ngữ Đại Tôn Sư Ninja
+E05581	Biểu ngữ thắng giải của LordTeddington
+E05582	Biểu Ngữ Hồ Sơ Bọt Kỹ Sư
+E05583	Biểu Ngữ Bọt Kỹ Sư
+E05584	Biểu ngữ thắng giải của DREAD_LEAD
+E05585	Vật Phẩm Tùy Chỉnh - Bẫy Keo Ong Mật
+E05586	Bẫy Ong Mật
+E05587	Ngay cả Bloon cũng chậm lại khi bị ong bâu kín!
+E05588	Vật Phẩm Tùy Chỉnh - Nông Dân Chuối Hóa Trang Chuối
+E05589	Nông Dân Hóa Trang Chuối
+E05590	Có gì gọi là quá nhiều chuối không? "Làm gì có!" Nông Dân Chuối nói vậy. Lấy bộ hóa trang chuối cho Nông Dân Chuối để việc trồng chuối thêm chuối chuối hơn chút nữa.
+E05591	Ảnh Đại Diện - Tiếng Thét
+E05592	Ảnh Đại Diện Tiếng Thét
+E05593	Chỉ một con khỉ điên mới vẽ được thế này. Đồ Sưu Tầm Có Thời Hạn!
+E05594	Biểu Ngữ Hồ Sơ Vải Chắp Vá
+E05595	Biểu Ngữ Vải Chắp Vá
+E05596	Cuộn mình trong chăn chắp vá với cốc ca cao... Hoặc chỉ cần trang bị biểu ngữ ấm cúng này.
+E05597	Biểu Ngữ Hồ Sơ Tia Nắng
+E05598	Biểu Ngữ Tia Nắng
+E05599	Phô diễn tài chiến lược rực sáng của bạn hơn nữa với biểu ngữ đầy nắng này.
+E05600	Biểu Ngữ Hồ Sơ Bùng Nổ Sao
+E05601	Biểu Ngữ Bùng Nổ Sao
+E05602	Có người tin rằng sao là những quả cầu khí ở rất xa, nặng tới mức trọng lực khổng lồ của chúng kích hoạt phản ứng tổng hợp hạt nhân sâu trong lõi. Bọn này chỉ biết chúng đẹp và lấp lánh.
+E05603	Biểu Ngữ Hồ Sơ Hành Lang Ma Ám
+E05604	Biểu Ngữ Hành Lang Ma Ám
+E05605	Kinh-hoàng-hóa hồ sơ với Biểu Ngữ Hành Lang Ma Ám. Những vết cào rợn người và chân dung đau khổ để chia buồn hay kỷ niệm Halloween. Đồ Sưu Tầm Có Thời Hạn!
+E05606	Ảnh Đại Diện - Não Khỉ
+E05607	Ảnh Đại Diện Não Khỉ
+E05608	Một hình hài tàn tạ quấn băng sờn rách, vươn tay tìm vài bộ NÃO ngon lành!!! Đồ Sưu Tầm Có Thời Hạn!
+E05609	Biểu Ngữ Thú Cưng Náo Loạn
+E05610	Biểu Ngữ Thú Cưng Náo Loạn
+E05611	Một bữa tiệc thú cưng ngộ nghĩnh! Trang bị biểu ngữ này để tôn vinh các thú cưng của Bloons TD 6!
+E05612	Biểu Ngữ Lãnh Thổ Tranh Chấp
+E05613	Biểu Ngữ Lãnh Thổ Tranh Chấp
+E05614	Trang bị biểu ngữ này để thể hiện quyết tâm chiếm các ô lục giác. Đỏ đấu Xanh chưa bao giờ đẹp thế này.
+E05615	Biểu Tượng Kiwi Kung Fu
+E05616	Biểu Tượng Kiwi Kung Fu
+E05617	Gây bất ngờ cho đối thủ bằng cú đá bay từ loài chim không biết bay yêu thích của bạn.
+E05618	Biểu Tượng Con Mắt Toàn Tri
+E05619	Biểu Tượng Con Mắt Toàn Tri
+E05620	Trang bị biểu tượng Đội này và đối thủ sẽ hoài nghi mọi nước đi của chúng.
+E05621	Khung Cuộn Giấy Ninja
+E05622	Khung Cuộn Giấy Ninja
+E05623	Khung thể hiện sự tận tâm của Đội với nghệ thuật Ninja cổ xưa.
+E05624	Khung Nhận Thức
+E05625	Khung Nhận Thức
+E05626	Thể hiện tri thức bắn nổ Bloon vượt trội của Đội bằng Khung Nhận Thức.
+E05627	Khỉ Thủy Thủ Hải Tặc
+E05628	Khỉ Thủy Thủ Hải Tặc
+E05629	Yar! Chào đón tên láu cá này tới căn cứ Lãnh Thổ Tranh Chấp và các Đội khác sẽ cụp buồm bỏ chạy. [Island Slot]
+E05630	Kính Thiên Văn Khúc Xạ
+E05631	Kính Thiên Văn Khúc Xạ
+E05632	Chiêm ngưỡng kỳ quan vũ trụ hoặc chỉ để các Đội đối thủ nghĩ bạn đã do thám đường tới chiến thắng. [Island Slot]
+E05633	Công Trình Lâu Đài Kiên Cố
+E05634	Công Trình Lâu Đài Kiên Cố
+E05635	Làm chủ hòn đảo và khiến các Đội khác phải thề trung thành với công trình trung cổ tráng lệ này cho căn cứ. [Main Building Slot]
+E05636	Thuyền Hải Tặc Mini
+E05637	Thuyền Hải Tặc Mini
+E05638	Trong lúc các Đội khác nhìn bạn chiếm ô của họ, dùng con thuyền mini hùng mạnh này để báo cho họ biết bạn đang cướp kho báu. [Water Slot]
+E05639	Thỏ Mặt Trăng
+E05640	Thỏ Mặt Trăng
+E05641	Lãnh Thổ Tranh Chấp là chuyện chiếm giữ, và chú Thỏ Mặt Trăng đáng yêu này sẽ chiếm trọn trí tưởng tượng của mọi người. [Air Slot]
+E05642	Bỏ Chọn
+E05643	Thưởng Hằng Ngày
+E05644	Vé Người Chơi Hôm Nay
+E05645	Khi dùng Vé Người Chơi để chiếm một Ô
+E05646	Cúp Thưởng Hằng Ngày
+E05647	Tóm Tắt Ô
+E05648	+{0} Điểm LTTC
+E05649	Chào mừng tới Lãnh Thổ Tranh Chấp! Cùng Đội hợp sức, chiếm các Ô, đứng đầu bảng xếp hạng và nhận phần thưởng lớn!
+E05650	• Vé Chiếm chỉ bị dùng khi bạn chiếm được Ô. Vé làm mới mỗi 24 giờ.
+E05651	• Vé Chiếm chưa dùng sẽ vào kho Vé chung để thành viên khác trong Đội dùng vào ngày hôm sau. Vé đội không tính vào thứ hạng cá nhân.
+E05652	• Sau khi bị chiếm, điểm của Ô sẽ giảm dần theo thời gian, cho tới khi Ô trở thành trung lập.
+E05653	• Điểm LTTC nhận được khi chiếm Ô và mỗi giờ bạn tiếp tục giữ Ô. Điểm LTTC quyết định thứ hạng cá nhân và Đội trên bảng xếp hạng, nên hãy chiếm Ô thường xuyên nhất có thể!
+E05654	• Ô Biểu Ngữ là Ô khó hơn, cho nhiều Điểm LTTC hơn hẳn.
+E05655	• Ô Cổ Vật cho đội bạn quyền dùng các Tri Thức Cổ Vật mạnh mẽ, giúp bạn khi chiếm Ô. Trang bị Cổ Vật đã chiếm và góp vốn Cổ Vật Sự Kiện cùng Vật Phẩm Hằng Ngày ở Cửa Hàng Cúp Đội.
+E05656	• Tiến trình Ô được lưu mỗi 20 vòng và bạn chỉ có một bản lưu đang chơi dở mỗi lúc.
+E05657	Đây là Cửa Hàng Cúp Đội, nơi bạn mua Trang Trí Đội, và quản lý Cổ Vật cùng Vật Phẩm trong Lãnh Thổ Tranh Chấp.
+E05658	• Trang Trí Đội được mua và sở hữu riêng từng người. Người chơi rời đội sẽ mang theo Trang Trí đã mua.
+E05659	• Thị Trưởng và Phó Thị Trưởng có thể tùy chỉnh hồ sơ Đội với Biểu Ngữ, Khung và Biểu Tượng dành riêng cho Đội.
+E05660	• Trang trí đảo của Đội bằng Đồ Trang Trí cho ô đất, trời và nước, cùng công trình cho căn cứ chính của Đội. Mỗi thành viên có một chỗ đặt đồ trang trí, nhưng chỉ Thị Trưởng và Phó Thị Trưởng mới được đặt căn cứ chính.
+E05661	• Trong sự kiện Lãnh Thổ Tranh Chấp, bạn có thể trang bị Cổ Vật đã chiếm, và góp vốn Cổ Vật Sự Kiện cùng Vật Phẩm Hằng Ngày cho cả Đội.
+E05662	CHƠI XÃ HỘI
+E05663	Chọn tối đa 4 Cổ Vật Đã Chiếm
+E05664	Thưởng Tiếp Theo Sau:
+E05665	Số Thành Viên
+E05666	Tối Thiểu
+E05667	Quay Lại
+E05668	Mua Tiền Khỉ
+E05669	Hồ Sơ Người Chơi
+E05670	Bật/Tắt Thông Tin
+E05671	Thông Tin Cửa Hàng
+E05672	Đổi chế độ
+E05673	Bật/tắt máy hát
+E05674	Phát / Tạm Dừng
+E05675	Lên trên
+E05676	Xuống dưới
+E05677	Mua Tri Thức Khỉ
+E05678	Tìm Kiếm
+E05679	Google Play
+E05680	Chế độ xóa
+E05681	Chế độ thêm
+E05682	Bật/tắt chế độ xếp hạng
+E05683	Thông Tin
+E05684	Chuyển sang Khỉ Đặt Tên
+E05685	Đổi tên khỉ
+E05686	Chuyển sang Huy Chương
+E05687	Chuyển sang Cài Đặt
+E05688	Làm Mới
+E05689	Trang Đầu
+E05690	Trang Trước
+E05691	Trang Sau
+E05692	Trang Cuối
+E05693	Đặt Lại
+E05694	+
+E05695	-
+E05696	Hiện/Ẩn bảng
+E05697	Bật/Tắt Lặp Bài
+E05698	Bài Trước
+E05699	Bài Sau
+E05700	Chế độ thông tin
+E05701	Chế độ anh hùng
+E05702	Chế độ trang phục
+E05703	Chế độ trước
+E05704	Chế độ sau
+E05705	Ngắt kết nối tay cầm
+E05706	Bỏ hết khỉ
+E05707	Bỏ hết vật phẩm
+E05708	Tắt Tiếng
+E05709	Đặt thêm một Khỉ Phi Tiêu rồi nhấn [dpad_up] để Chơi
+E05710	Dễ đúng không? Nhấn [dpad_up] để bắt đầu vòng tiếp theo
+E05711	Tốc Độ x1
+E05712	Tốc Độ x3
+E05713	Xây tháp khỉ trong khu vực hợp lệ của bạn
+E05714	Khỉ Tức Thì
+E05715	Điều Khiển
+E05716	Gửi vòng / tua nhanh
+E05717	Gửi vòng đua
+E05718	Chưa gán
+E05719	Chưa gán
+E05720	Con trỏ tự do
+E05721	Đặt nhanh
+E05722	Cuộn
+E05723	Hiện/Ẩn bảng
+E05724	Chưa gán
+E05725	Tạm dừng
+E05726	Thẻ trước
+E05727	Thẻ sau
+E05728	Đặt chính xác, phím tắt kỹ năng
+E05729	Phím tắt kỹ năng
+E05730	Kỹ năng 2
+E05731	Xác nhận
+E05732	Hủy
+E05733	Kỹ năng 1 / Nút Chọn Tháp / Màn Hình Nâng Cấp
+E05734	Đổi thẻ
+E05735	Làm mới dữ liệu
+E05736	Thẻ trước
+E05737	Thẻ sau
+E05738	Sẵn Sàng
+E05739	Bạn Bè
+E05740	Số Vòng Tối Thiểu
+E05741	Số Vòng Tối Đa
+E05742	Số Khỉ Tối Đa
+E05743	Đổi thêm / xóa
+E05744	Đổi chọn / sửa
+E05745	Ngụy Trang
+E05746	Chơi Chung Tại Chỗ
+E05747	Tặng
+E05748	Biểu Cảm
+E05749	Đặt Mục Tiêu
+E05750	Quay lại nhóm
+E05751	Theo Con Trỏ
+E05752	Bật/Tắt Vạch Chia Bản Đồ
+E05753	Gửi
+E05754	Nâng Cấp
+E05755	Nâng Cấp Tiếp
+E05756	Nâng Cấp Hiện Tại
+E05757	Đã Khóa
+E05758	Nhận quà Prime Gaming
+E05759	Nhận Ngay
+E05760	Một Hai Cây
+E05761	Dreadbloon
+E05762	Từ Sâu Trong Lòng Đất Tối Tăm...
+E05763	Gã Khổng Lồ Bọc Thép!
+E05764	• Dreadbloon có thuộc tính Chì và giảm 1 mọi sát thương nhận vào.\\n• Mỗi khi chạm tới một đầu lâu, Dreadbloon mọc Vỏ Giáp Gốm và Bloon Đá Kinh Hoàng bắt đầu xuất hiện ở đầu đường.\\n• Khi Dreadbloon xuất hiện, nó miễn nhiễm với tháp Cơ Bản. Ở mỗi đầu lâu, khả năng miễn nhiễm đổi sang loại tháp khác: Quân Sự, Phép Thuật, Hỗ Trợ.\\n• Bloon Đá Kinh Hoàng và Vỏ Giáp Gốm cũng có các miễn nhiễm này.\\n• Bloon Đá Kinh Hoàng có khả năng Khiêu Khích Mạnh, hãy cẩn thận tháp của bạn đang nhắm vào đâu!
+E05765	Miễn Nhiễm: Cơ Bản
+E05766	Miễn Nhiễm: Quân Sự
+E05767	Miễn Nhiễm: Phép Thuật
+E05768	Miễn Nhiễm: Hỗ Trợ
+E05769	Kháng
+E05770	Miễn Nhiễm
+E05771	Trang Phục Churchill Xe Trượt
+E05772	Hạ Bloon với niềm vui Giáng Sinh, từng quả bom gói quà một.
+E05773	Churchill Xe Trượt
+E05774	Biểu Ngữ Hồ Sơ Chúc Mừng Mùa Lễ
+E05775	Biểu Ngữ Chúc Mừng Mùa Lễ
+E05776	Tận hưởng không khí vui tươi của mùa lễ mùa đông này hay quanh năm với biểu ngữ băng giá vui nhộn này. Đồ Sưu Tầm Có Thời Hạn!
+E05777	Biểu Ngữ Hồ Sơ Đĩa Đao Boomerang
+E05778	Biểu Ngữ Đĩa Đao Boomerang
+E05779	Biểu ngữ thắng giải của ReconScoutTeemo
+E05780	Biểu Ngữ Hồ Sơ Ký Tự Cổ
+E05781	Biểu Ngữ Ký Tự Cổ
+E05782	Biểu ngữ thắng giải của PvtMagnuS
+E05783	Ảnh Đại Diện - Vòng Hoa Giáng Sinh
+E05784	Ảnh Đại Diện Vòng Hoa Giáng Sinh
+E05785	Lan tỏa may mắn và niềm vui tới mọi người với ảnh đại diện Vòng Hoa Giáng Sinh này. Đồ Sưu Tầm Có Thời Hạn!
+E05786	Ảnh Đại Diện - Hóa Thân Thịnh Nộ
+E05787	Ảnh Đại Diện Hóa Thân Thịnh Nộ
+E05788	Cuối cùng! Phải mất bao lâu mới tới lượt ta hả?! Tên ta có chữ Hóa Thân (Avatar) cơ mà, trời đất chuối ơi!
+E05789	Ảnh Đại Diện - Chúc Mừng Ngày Lễ
+E05790	Ảnh Đại Diện Chúc Mừng Ngày Lễ
+E05791	Niềm háo hức của Etienne khi được thêm drone dịp Giáng Sinh sẽ làm ai cũng vui lây. Đồ Sưu Tầm Có Thời Hạn!
+E05792	Ảnh Đại Diện - Độ Không Tuyệt Đối
+E05793	Ảnh Đại Diện Độ Không Tuyệt Đối
+E05794	Nếu trông ngầu là quan trọng, bạn không thể sai với ảnh đại diện Khỉ Băng này.
+E05795	Hoạt Ảnh Tuyết và Chuông Xe Trượt
+E05796	Chuông Xe Trượt
+E05797	Lấy ngay biểu cảm toàn màn hình xứ sở mùa đông thần tiên này và lan tỏa niềm vui tới Người Chơi 1, 2 hoặc 4! Đồ Sưu Tầm Có Thời Hạn!
+E05798	Chuối Hộp Quà Trang Trại Chuối
+E05799	Hộp Quà Trang Trại Chuối
+E05800	Không gì tuyệt hơn Trang Trại Chuối mọc ra quà! Trong quà có gì? Tất nhiên là chuối rồi! Đồ Sưu Tầm Có Thời Hạn!
+E05801	Đạn Cầu Tuyết Khỉ Phi Tiêu
+E05802	Cầu Tuyết Khỉ Phi Tiêu
+E05803	Không rõ sao chúng giỏi thế dù lớn lên trong rừng, nhưng hãy thử đổi đạn này và xem vì sao Khỉ Phi Tiêu luôn thắng trận ném tuyết. Đồ Sưu Tầm Có Thời Hạn!
+E05804	Đạn Nhũ Băng và Bông Tuyết Máy Bắn Đinh
+E05805	Nhũ Băng Máy Bắn Đinh
+E05806	Nếu bạn mê combo Máy Bắn Đinh cùng Khỉ Băng, nó sẽ còn lấp lánh hơn khi đinh là nhũ băng và lưỡi dao là bông tuyết. Đồ Sưu Tầm Có Thời Hạn!
+E05807	Đạn Bông Tuyết Khỉ Ninja
+E05808	Bông Tuyết Khỉ Ninja
+E05809	Bông tuyết mong manh\\nPhóng nhanh từ tay Ninja\\nĐối xứng sắc lẹm\\n\\nĐồ Sưu Tầm Có Thời Hạn!
+E05810	Công Trình Cây Thông Noel
+E05811	Công Trình Cây Thông Noel
+E05812	Biến Căn Cứ thành cái cây!? Lũ khỉ sẽ sống ở đâu? Khoan... thôi bỏ đi.\\nĐưa đội bạn vào không khí lễ hội với căn cứ Cây Thông Noel này. [Main Building Slot]
+E05813	Biểu Ngữ Bông Tuyết Mong Manh
+E05814	Biểu Ngữ Bông Tuyết Mong Manh
+E05815	Sự phức tạp giản đơn của bông tuyết là sự hoàn hảo, giống như đội của bạn.
+E05816	Biểu Ngữ Chuối Nướng
+E05817	Biểu Ngữ Chuối Nướng
+E05818	Làm cả Đội thèm chảy nước miếng với chuối nướng bên lửa trại!
+E05819	Khung Bloon
+E05820	Khung Bloon
+E05821	Biến Đội thành kẻ thù của mọi người với khung Bloon tàn nhẫn này.
+E05822	Khung Quân Sự
+E05823	Khung Quân Sự
+E05824	Một Đội nhiệt huyết chẳng là gì nếu thiếu tổ chức và kỷ luật.
+E05825	Biểu Tượng Vương Miện
+E05826	Biểu Tượng Vương Miện
+E05827	Ủng hộ Đội của bạn tranh ngôi báu phi tiêu.
+E05828	Biểu Tượng Người Ngoài Hành Tinh
+E05829	Biểu Tượng Người Ngoài Hành Tinh
+E05830	Biểu tượng cho khi Đội của bạn đỉnh tới mức ngoài hành tinh!
+E05831	Tiếp Thêm Sinh Lực
+E05832	Có 75 cường hóa cùng lúc trên các Khỉ của bạn
+E05833	Bạn có chắc muốn xóa nhà cung cấp này khỏi tài khoản? <br><br><b>Có thể mất tới 3 giờ để nhà cung cấp được gỡ khỏi tài khoản</b>
+E05834	Đã Gỡ Nhà Cung Cấp.<br><br>Trang này sẽ sớm đóng lại
+E05835	Liên Kết Tài Khoản Bổ Sung
+E05836	Đăng Nhập Bằng Amazon
+E05837	Lấy mã liên kết
+E05838	Hãy mở game trên thiết bị kia và nhập mã sau khi được yêu cầu. Mã này có hiệu lực trong 10 phút.
+E05839	Đánh Giá Hết Hạn Sau
+E05840	Đánh Giá
+E05841	Đồng bộ cài đặt trận thất bại. Vui lòng thử trận mới.
+E05842	iCloud
+E05843	Đã Tắt iCloud
+E05844	Đã Bật iCloud
+E05845	Thẻ người chơi
+E05846	Tay cầm đã ngắt kết nối. Vui lòng kết nối lại và thử lại.
+E05847	Trùm Đã Nổ
+E05848	Sát Thương Lên Trùm
+E05849	Ngục Tối
+E05850	Giữa Đường
+E05851	Trang Phục Pat Kaiju
+E05852	Pat Kaiju
+E05853	Một quái thú kỳ lạ, nhưng hiền lành tới đáng sợ.
+E05854	Hiệu Ứng Đặt & Nâng Cấp Khe Nứt Địa Ngục Biker Bones
+E05855	Khe Nứt Địa Ngục Biker Bones
+E05856	Lấy hiệu ứng Khe Nứt Địa Ngục này và xem Biker Bones cưỡi chiến mã sắt lao vào trận, đốt lốp cực ngầu sau mỗi lần nâng cấp. Chỉ dành cho Biker Bones.
+E05857	Thú Cưng Tắc Kè Hoa Khỉ Bắn Tỉa
+E05858	Tắc Kè Hoa Bắn Tỉa
+E05859	Nằm chờ, ngụy trang hoàn hảo giữa tán lá. Một con ruồi bay qua và VÚT! Chiếc lưỡi phóng ra tóm gọn. Không, không phải Khỉ Bắn Tỉa, mà là tắc kè hoa cưng của Khỉ Bắn Tỉa!
+E05860	Ảnh Đại Diện - Bloonarius
+E05861	Ảnh Đại Diện Bloonarius
+E05862	Bloonarius Kẻ Bơm Phồng, thức giấc từ đầm lầy sủi bọt của nó.
+E05863	Ảnh Đại Diện - Patch Chăm Học

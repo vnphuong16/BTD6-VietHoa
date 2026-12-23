@@ -1,0 +1,320 @@
+E11852	Chữ bị gắn cờ: {0}. Từ chối mod, hoặc bỏ cờ để duyệt.
+E11853	Biểu tượng phản cảm
+E11854	Không có biểu tượng phản cảm
+E11855	Đánh dấu các lựa chọn phù hợp nhất với mod này. Chữ bạn gắn cờ sẽ đặt mục Ngôn ngữ phản cảm. Nếu mod không có ngôn ngữ hay biểu tượng phản cảm, hãy duyệt nó.
+E11856	Gắn cờ chữ phản cảm
+E11857	Lý do dựa trên cờ của bạn. Bỏ cờ để xóa lý do.
+E11858	Mod không tải được nên không thể duyệt.
+E11859	Áp Dụng
+E11860	Không tìm thấy dữ liệu với các bộ lọc này.
+E11861	Mô Tả:
+E11862	Bỏ Yêu Thích
+E11863	Mô tả của người tạo đã bị ẩn.
+E11864	Đảo {0}, {1}
+E11865	{0} thêm tháp. Mod theo đảo không thể thêm tháp, vì thủy thủ đoàn được chọn trước đảo 1. Hãy thêm nó vào Mọi đảo.
+E11866	Mod giờ nằm ở Mọi Đảo. Đã xóa các bản riêng khỏi: {0}
+E11867	Mod Cho Mọi Đảo
+E11868	Mod Theo Đảo
+E11869	Nội Dung Chưa Đồng Bộ
+E11870	Mod của bạn:
+E11871	Thử thách của bạn:
+E11872	Hành Trình của bạn:
+E11873	Bản đồ của bạn:
+E11874	Bạn có một phiên bản mod này trên đám mây.\\nBạn có muốn tạo bản sao trên thiết bị này?
+E11875	Bạn có một phiên bản thử thách này trên đám mây.\\nBạn có muốn tạo bản sao trên thiết bị này?
+E11876	Bạn có một phiên bản Hành Trình này trên đám mây.\\nBạn có muốn tạo bản sao trên thiết bị này?
+E11877	Bạn có một phiên bản bản đồ này trên đám mây.\\nBạn có muốn tạo bản sao trên thiết bị này?
+E11878	Báo Cáo Mod Này
+E11879	Đánh dấu các lựa chọn phù hợp nhất với mod này. Sau khi xác nhận, mod sẽ được người kiểm duyệt xem xét.
+E11880	Tổng
+E11881	Hai phiên bản của cùng một mod không thể chơi cùng nhau. Giữ một phiên bản của mỗi mod sau, rồi chia sẻ lại:\\n{0}
+E11882	Mỗi mod sau xuất hiện hai lần trong danh sách. Giữ lại một bản của mỗi cái:\\n{0}
+E11883	Cập Nhật
+E11884	Cập nhật thành công!
+E11885	Không lấy được phiên bản này. Thử lại sau.
+E11886	Đã Sửa
+E11887	Lịch Sử Phiên Bản
+E11888	Mọi Phiên Bản
+E11889	Khôi Phục
+E11890	Khôi phục phiên bản này?
+E11891	Bản nháp của bạn sẽ thành bản sao của phiên bản {0}. Những thay đổi chưa chia sẻ sẽ bị mất.
+E11892	{0} (v{1})
+E11893	Cái này chưa từng được xuất bản nên đây là bản duy nhất. Xóa rồi sẽ không thể khôi phục.
+E11894	Xóa khỏi thiết bị này. Bản bạn đã xuất bản vẫn còn trên trình duyệt, và bạn có thể tải lại.
+E11895	Xóa khỏi thiết bị này. Bạn có thể tải lại bản đã xuất bản, nhưng những thay đổi kể từ lần xuất bản đó sẽ mất vĩnh viễn.
+E11896	Xuất bản phiên bản mới của thử thách này?
+E11897	Xuất bản phiên bản mới của bản đồ này?
+E11898	Xuất bản phiên bản mới của Hành Trình này?
+E11899	Đã chia sẻ {0}: {1}
+E11900	Tạo bản sao của riêng bạn? Nó sẽ nằm trong Trung Tâm Sáng Tạo. Bạn có thể thoải mái sửa bản sao. Bản gốc giữ nguyên.
+E11901	Game đã cập nhật sau khi bạn tạo thay đổi này nên nó không còn hoạt động. Bạn có thể xóa và tạo lại.
+E11902	Đang bật mod thay đổi lối chơi. Trận này không cho Tiền Khỉ hay phần thưởng nào khác.
+E11903	{0} sẽ bị gỡ khỏi mod của bạn.
+E11904	Trình Sửa Mod
+E11905	Chào mừng tới Trình Sửa Mod!
+E11906	Đồng thời thay đổi mọi nâng cấp sau nâng cấp này, trên mọi nhánh.
+E11907	Đồng thời thay đổi các nhánh chéo của nâng cấp này, nhưng không đổi các cấp cao hơn trên nhánh của nó.
+E11908	Để tạo mod, nhấn "Mod Mới", rồi chọn thứ bạn muốn mod. Bạn có thể thay đổi tháp, anh hùng, bloon, bộ vòng và nhiều thứ khác, thậm chí sao chép một tháp hay bộ vòng để tạo cái hoàn toàn mới!
+E11909	Trong trình sửa, bạn có thể thay đổi đủ loại giá trị. Bạn có thể theo dõi mọi thay đổi đã làm bằng cách xem Danh Sách Mod.
+E11910	Tháp hoạt động hơi khác: thay đổi ở một nâng cấp cũng có thể đổi cùng giá trị ở nâng cấp khác. Khi đó, nhấn Kiểm Tra trên bảng của giá trị đó để xem và sửa cách các thay đổi được liên kết.
+E11911	Bạn có thể kiểm soát thay đổi ảnh hưởng tới những nâng cấp nào bằng cách đặt Kiểu Liên Kết, như mô tả ở trên.
+E11912	Giống Lan Truyền Tất Cả hoặc Trực Tiếp, nhưng các nâng cấp bạn loại ra sẽ giữ nguyên.
+E11913	Không ảnh hưởng nâng cấp khác.
+E11914	Tạo mod xong thì chia sẻ nhé! Bật chúng trong Trình Quản Lý Mod để chơi trong trận của riêng bạn, và thậm chí thêm vào thử thách và Hành Trình! Chúc vui!
+E11915	Khám phá nhiều chế độ sáng tạo để tùy biến trải nghiệm Bloons TD 6, chia sẻ với cộng đồng, và nhận cả Tán Thưởng nữa! Trở thành người sáng tạo ngay hôm nay!
+E11916	Bạn từng muốn sửa các yếu tố cốt lõi của Bloons TD 6? Vậy Hệ Thống Mod dành cho bạn! Thoải mái thử nghiệm, tạo đủ kiểu kết hợp kỳ quặc, và bật mod để chơi trong các trận của riêng bạn.
+E11917	Hành Trình giống thử thách, nhưng trải dài cả chuyến hải trình qua nhiều đảo, mỗi đảo một thử thách riêng! Người chơi chọn thủy thủ đoàn trước khi ra khơi, và đoàn đó đi cùng họ tới cuối.
+E11918	Là người sáng tạo, nội dung bạn xuất bản có thể nhận Tán Thưởng từ người chơi khác! Đăng ký tại Nexus.gg làm người sáng tạo chính thức để nhận phần chia từ Tán Thưởng.
+E11919	Mod này có thay đổi mới. Chia sẻ sẽ tạo phiên bản mới.
+E11920	Đạt Cấp {0} để mở khóa
+E11921	Lãnh Thổ Tranh Chấp, Mùa Xã Hội và nhiều hơn nữa!
+E11922	Dùng Tự Do
+E11923	Cho Phép Sao Chép
+E11924	Đã sao chép mod! Giờ bạn có thể dán vào mod khác.
+E11925	Có Mod
+E11926	Mọi Nội Dung
+E11927	{0}\\nTừ mod: {1}
+E11928	{0}\\nTừ một mod
+E11929	{0} Tùy Chỉnh
+E11930	Bộ Vòng
+E11931	Nội Dung Mod
+E11932	Chỉ trang trí
+E11933	Không Mod
+E11934	Cảnh Báo Trang Trí
+E11935	Diện mạo này thêm bộ phận vào tháp nên mod sẽ không còn được tính là mod trang trí. Tiếp tục?
+E11936	Diện Mạo Bloon
+E11937	Chọn Diện Mạo Bloon
+E11938	Chọn Diện Mạo Bloon khi hiệu ứng đang hoạt động.
+E11939	Lớp Diện Mạo
+E11940	Áp Lên
+E11941	Bloon
+E11942	Chỉ Bloon
+E11943	Chỉ MOAB
+E11944	Thêm tiền khi nổ
+E11945	Hiện chữ tiền
+E11946	Thời gian hiện chữ tiền (giây)
+E11947	Tạo đạn khi trúng
+E11948	Tạo đạn khi hết thời gian
+E11949	Tạo đạn khi hết xuyên
+E11950	À, Bãi Phế Liệu. Bạn biết không, Quincy bắn nổ Bloon đầu tiên ở đây đấy. Còn có một khung Máy Hút Bloon cũ nữa. Gần đây nó biến mất, nên với vỏn vẹn 5 đồng chuối trong túi, tôi quyết định đi điều tra.
+E11951	Hãy tưởng tượng: một ngày nắng đẹp. Thật ra trời khá âm u, nhưng đây là chuyện vui nên bạn sẽ tha thứ cho chút sáng tạo của tôi.
+E11952	Tôi đang lục lọi Bãi Phế Liệu, chẳng tìm thấy manh mối gì về chuyện xảy ra với Máy Hút Bloon, thì nghe thấy tiếng huyên náo.
+E11953	Tôi quyết định trốn vào một cái hộp, phòng khi đó là Bloon. Bạn thấy đấy, có cảm giác chúng sắp tới.
+E11954	"Có Bloon đang tới!" Tôi nghe một chú khỉ hét lên. "Hai cậu ra đó đi, tôi hoàn thiện thuật toán giảm chấn con quay này rồi ra giúp ngay."
+E11955	Bạn có thể tưởng tượng tôi phấn khích cỡ nào! Tôi rút sổ ra ghi lại những gì nghe được, và khi ngẩng lên...
+E11956	Hai chú khỉ, hiên ngang đứng trên mấy thùng hàng, cầm thứ gì đó trông rất quen.
+E11957	"Hú!" một chú hét lên. "Đây có thể là phế-minh vĩ đại nhất của chúng ta!" chú kia hét lại.
+E11958	Phế-minh? Tôi ghi lại chữ 'Khỉ Nghiền Bloon' và gạch chân. Rồi ngồi xem họ nghiền nát vài con Bloon.
+E11959	"Lũ Bloon này không chậm lại!" một Khỉ Nghiền Bloon cảnh báo. "Bọn tôi cần cậu ra đây dù có con quay quá đà đi nữa!"
+E11960	"Con quay quá đà"? Tôi vội ghi lại, lại một ghi chú không đúng lúc. Khi ngẩng lên...
+E11961	Lại một Khỉ Nghiền Bloon nữa, lần này lái một cỗ máy kỳ diệu bay lượn khắp Bãi Phế Liệu.
+E11962	Đám Khỉ Nghiền Bloon đánh Bloon khá tốt. Tôi thấy tiềm năng lớn ở họ, ngay cả trước khi thấy hết mọi thứ. Nhưng họ có vẻ chưa hoàn toàn sẵn sàng.
+E11963	"Này!" Tôi hét lên từ trong hộp. "Có MOAB sắp xuất hiện. Các cậu có gì hạ được nó không?"
+E11964	"Cuối cùng cũng chịu lên tiếng hả?" họ làm như đã biết tôi ở đó. "Ừ, chắc là có. Ít công nghệ ngoài hành tinh bọn tôi nhặt được chắc xé toạc được MOAB!"
+E11965	"Sẽ không kịp tái chế phế liệu Bloon để mua nâng cấp đâu, dùng tiền mặt bọn mình tìm được đi."
+E11966	Tôi gần như nghe được tiếng "ka-ching"; bỗng dưng họ có đủ tiền mua nâng cấp cần thiết.
+E11967	"Cảm ơn nhé, bạn!" một Khỉ Nghiền Bloon nói với tôi. "Không biết bọn tôi có trụ nổi nếu không có cậu giúp không."
+E11968	"Không, không cần cảm ơn đâu," tôi khiêm tốn đáp.
+E11969	"Tiếp theo bọn tôi tới Đua Xe Bãi Phế Liệu," một Khỉ Nghiền Bloon khác bảo tôi. "Cậu nên tới xem!"
+E11970	Ngày trọng đại đã tới! Đám Khỉ Nghiền Bloon đã hoàn thiện nâng cấp và thuật toán, thậm chí còn dán thông báo xem có Khỉ nào muốn tham gia.
+E11971	Tôi đã kể với Rosalia về tài chế tạo ấn tượng của họ và cô ấy đã sẵn sàng. Tôi cũng thấy một nhóm Monkeygram Xưởng Gai trả lời đám Nghiền Bloon, nên chắc họ cũng tham gia.
+E11972	Đám Khỉ Nghiền Bloon đã sẵn sàng xé nát lũ Bloon!
+F00001	Không Có Gì Xảy Ra
+F00002	Suýt nữa là toi
+F00003	Bạn không muốn chơi
+F00004	Bạn tìm thấy {0} ở Biên Cương!
+F00005	Chào đón họ trở lại.
+F00006	Báo họ rằng không cần họ nữa.
+F00007	Để họ đó lúc này.
+F00008	{0} đã quay lại nhóm Người Làm Trại của bạn!
+F00009	Họ đã đi mãi mãi.
+F00010	Họ sẽ đợi bạn quay lại.
+F00011	{0} ghé vào trại và muốn làm Người Làm Trại của bạn.
+F00012	Tất nhiên rồi, bạn hiền! Chào mừng tới trang trại.
+F00013	Xin lỗi, phòng ngủ hết chỗ rồi.
+F00014	Đã thêm {0} vào nhóm Người Làm Trại!
+F00015	{0} ném đất bẩn hôi rình vào bạn rồi bỏ chạy
+F00016	{0} nghe danh chiến công của bạn, và muốn đi cùng!
+F00017	Rất vui có bạn đồng hành!
+F00018	Xin lỗi, chúng tôi đủ người rồi.
+F00019	Đã thêm {0} vào nhóm Người Làm Trại!
+F00020	{0} lên đường.
+F00021	{0} biết danh tiếng của bạn, họ xin gia nhập miễn phí!
+F00022	Chào mừng vào đội!
+F00023	Xin lỗi bạn hiền, có lẽ để lần sau.
+F00024	Đã thêm {0} vào nhóm Người Làm Trại!
+F00025	{0} bỏ đi, có vẻ buồn bã.
+F00026	{0} hỏi bạn đã nghe danh họ chưa, họ khá nổi tiếng đấy! Bạn sẽ được yêu mến hơn nhiều ở Biên Cương nếu họ ở trong Đội Ngũ.
+F00027	Nghe được đấy, chào mừng vào đội!
+F00028	Chúng tôi đủ người rồi.
+F00029	Đã thêm {0} vào nhóm Người Làm Trại!
+F00030	{0} lên đường.
+F00031	{0} chán ngấy sự lề mề của bạn rồi. Thất bại đó là quá đủ!
+F00032	Tạm biệt {0}!
+F00033	Chà, {0} đã bỏ đi. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00034	Thất bại đó thật mất mặt với {0}, họ quyết định thử vận may một mình.
+F00035	Năn nỉ họ ở lại!
+F00036	Bạn chúc họ may mắn.
+F00037	{0} suy nghĩ lại và quyết định ở lại.
+F00038	Năn nỉ chỉ làm mọi thứ tệ hơn, {0} đã rời Đội Ngũ. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00039	{0} đã rời Đội Ngũ. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00040	Sau thất bại vừa rồi, {0} cảm thấy mình không hợp với việc này.
+F00041	Không phải vậy đâu!
+F00042	Có lẽ bạn nói đúng.
+F00043	Sau một hồi động viên, {0} lấy lại tinh thần và quyết định ở lại.
+F00044	Bạn nói gì {0} cũng không tin, họ chạy đi trong nước mắt. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00045	{0} lên đường, mong họ tìm được thứ mình đang tìm. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00046	Sau thất bại đó, {0} quyết định họ có thể dùng tài năng ở nơi khác tốt hơn.
+F00047	Tùy bạn thôi.
+F00048	{0} đã rời khỏi bạn. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00049	{0} nghĩ họ đã thấy một cái rương đâu đó ở Biên Cương.
+F00050	Bạn biết nhìn ra cơ hội. Cử {0} đi xem.
+F00051	Có vẻ mạo hiểm. Bỏ qua chiến lợi phẩm.
+F00052	Thành công! {0} tìm được rương và mang về {1} Bananite!
+F00053	{0} đi đã lâu. Có lẽ họ bị lạc. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00054	{0} nghe bạn kể có một cỗ xe ngựa cũ chở đầy Bananite bị chôn ở Biên Cương. Họ muốn đi tìm.
+F00055	Cử {0} đi tìm cỗ xe ngựa bị chôn.
+F00056	Có vẻ mạo hiểm. Giữ {0} ở lại.
+F00057	Thành công! {0} quay về với {1} Bananite!
+F00058	Đã mấy tiếng rồi! Chắc {0} bị lạc. Họ sẽ lang thang đâu đó ở Biên Cương.
+F00059	{0} thấy vài con quạ gần trại, đang dòm ngó Bananite của bạn
+F00060	Đuổi chúng đi
+F00061	Kệ chúng
+F00062	Tốn chút công sức và {0} mất thể lực, nhưng Bananite an toàn.
+F00063	{0} kệ chúng và lũ chim sà xuống, cướp {1} Bananite.
+F00064	Chơi một ván bài với {0}? Người thắng được 1000 Bananite dĩ nhiên rồi!
+F00065	Chơi luôn!
+F00066	Thôi, cảm ơn.
+F00067	{0} không đấu lại bài của bạn! Bạn nhận {1} Bananite.
+F00068	{0} có bài đẹp hơn. Chơi đẹp nào, giao ra {1} Bananite.
+F00069	{0} hỏi, Sấp hay Ngửa? Cược 200 Bananite.
+F00070	Ngửa.
+F00071	Sấp.
+F00072	Để lúc khác.
+F00073	Đoán hay đấy! Bạn nhận {1} Bananite.
+F00074	Tiếc quá! Bạn mất {1} Bananite.
+F00075	{0} giấu một nắm đá trong giày. Họ đố mọi người trong Đội Ngũ đoán có bao nhiêu viên, ai đoán gần nhất được thưởng!
+F00076	Năm?
+F00077	Tám?
+F00078	Mười bảy?
+F00079	Chính xác luôn! {0} đưa bạn {1} Bananite.
+F00080	Lệch vài viên, nhưng vẫn gần nhất! {0} đưa bạn {1} Bananite.
+F00081	Xin lỗi, chẳng gần chút nào! Chúc may mắn lần sau.
+F00082	{0} bày một bàn với ba cái cốc. Nếu đoán đúng viên đá nằm dưới cốc nào, bạn sẽ thắng Bananite! Bạn nhìn họ đảo cốc. Viên đá nằm dưới...
+F00083	Cốc bên trái!
+F00084	Cốc ở giữa!
+F00085	Cốc bên phải!
+F00086	Họ nhấc cốc lên và... bạn đoán đúng! {0} đưa bạn {1} Bananite.
+F00087	Họ nhấc cốc lên và... ồ, không phải cốc đó. Chúc may mắn lần sau!
+F00088	{0} vừa có được ít Bananite và thích chơi may rủi. Họ nói nếu bạn đặt cược Bananite, họ sẽ tung đồng xu. Ngửa thì họ nhân ba số Bananite của bạn, sấp thì họ giữ luôn.
+F00089	Cược 100 Bananite!
+F00090	Cược 1000 Bananite!
+F00091	Cược 10000 Bananite!
+F00092	Hôm nay thôi.
+F00093	Ngửa! Bạn nhận {1} Bananite!
+F00094	Sấp! Bạn mất {1} Bananite.
+F00095	Đi bộ nhiều khiến {0} thấy mình trưởng thành hơn. Họ thấy mạnh mẽ hơn và muốn bỏ qua giá nâng cấp thông thường để tiến bộ hơn với tư cách một chú Khỉ và một người bạn.
+F00096	Nhận nâng cấp giảm giá cho {0}
+F00097	Lờ đi khoảnh khắc trưởng thành của họ.
+F00098	{0} được nâng cấp giảm giá!
+F00099	{0}, {1} và {2} đang chơi bài, nhưng chẳng ai biết luật! Giúp họ chọn người thắng.
+F00100	{0} có Hai Đôi
+F00101	{0} có Thùng Phá Sảnh Thượng
+F00102	{0} có 5 lá J
+F00103	{0} thắng và thấy sảng khoái
+F00104	Bạn thấy một cục bùn kỳ lạ dính dưới giày. {0} và {1} xung phong nếm thử.
+F00105	Để {0} thử.
+F00106	Chắc chắn {1} xứng đáng nhất.
+F00107	Hả? Ghê quá. Vứt vào thùng rác đi.
+F00108	May quá! {0} nhận {1} trong {2} vòng
+F00109	Lẽ ra phải đoán trước. {0} mất thể lực.
+F00110	{0} thách {1} đấu nhảy đồng quê và họ muốn bạn làm giám khảo! Ai nhảy đỉnh hơn?
+F00111	{0} nhảy ngầu hơn.
+F00112	{0} phấn khích lắm! Họ nhận {1} trong {2} vòng chiến đấu.
+F00113	{0} muốn cho bạn xem trò ảo thuật họ đang tập.
+F00114	Được, xem nào!
+F00115	Để lúc khác.
+F00116	Wow! Sao họ làm được vậy? {0} thấy tự hào. Họ nhận {1} trong {2} vòng!
+F00117	Gần như ổn nhưng có vài sơ suất nhỏ, {0} cần tập thêm chút.
+F00118	Họ diễn vụng tới mức bạn nhìn thấu luôn, {0} xấu hổ và sẽ bị {1} trong {2} vòng.
+F00119	{0} thề là vừa thấy thứ gì đó... đằng kia, sau tảng đá.
+F00120	Đi xem thử nào.
+F00121	Ừ, chắc vậy.
+F00122	Hóa ra có Bloon ngụy trang trốn sau đó thật, may mà {0} phát hiện! {0} nhận {1} trong {2} vòng.
+F00123	May mà không có gì xấu, tìm được {1} Bananite!
+F00124	Hóa ra chẳng có gì.
+F00125	{1} thách {0} chơi Oẳn Tù Tì! {0} nên ra gì? Oẳn tù tì...
+F00126	Bao!
+F00127	Kéo!
+F00128	Búa!
+F00129	{0} thắng! Họ nhận {1} trong {2} vòng.
+F00130	{0} thua...
+F00131	Vui vì thắng, {0} nhận {1} trong {2} vòng!
+F00132	{0} bày một trò chơi và rủ {1} chơi. Trò chơi là ném đá vào vòng tròn cách vài bước chân, nên ném thế nào?
+F00133	Ném cẩn thận.
+F00134	Ném hết sức bình sinh!
+F00135	{0} hơi quá cẩn thận, viên đá còn chưa tới nửa đường.
+F00136	Nhẹ nhàng thôi! {0} ném hoàn hảo vào vòng tròn! Họ nhận {1} trong {2} vòng.
+F00137	Đúng thế! {0} ném trúng vòng tròn. Họ nhận {1} trong {2} vòng.
+F00138	Úi, có lẽ hơi mạnh quá, thay vì rơi vào vòng tròn nó lại trúng đầu {0}!
+F00139	Dù vậy, {0} nhận ra mình mạnh hơn mình tưởng, họ nhận {1} trong {2} vòng.
+F00140	{0} nấu một bữa thịnh soạn cho cả Đội Ngũ!
+F00141	Ăn thôi!
+F00142	Ngon tuyệt! Đội Ngũ thưởng thức bữa ăn {0} nấu, và nhận {1} trong {2} vòng.
+F00143	{0} quên nói là họ không biết nấu ăn. Mọi người nhận {1} trong {2} vòng.
+F00144	{0} mệt vì làm lụng.
+F00145	{0} lôi đàn ghi-ta ra và muốn đàn một bài.
+F00146	Nghe thử nào!
+F00147	Đội Ngũ khóc vì quá hay. Mọi thứ sẽ ổn thôi!
+F00148	Hóa ra hát không hay. Ai cũng cáu kỉnh.
+F00149	{0} bắt đầu kể chuyện ma quanh lửa trại!
+F00150	Cứ thử dọa xem!
+F00151	{0} kể một câu chuyện rùng rợn làm ai cũng sợ thấu xương! {0} thấy hăng hái hẳn!
+F00152	... còn phần còn lại của Đội Ngũ? Không hẳn.
+F00153	Chẳng đáng sợ mấy, thật ra chán tới mức mọi người ngủ thiếp đi và được nghỉ ngơi đã đời.
+F00154	... nhưng {0} buồn vì chẳng ai thích chuyện của mình.
+F00155	{0} cảm động trước sự chăm chỉ của Đội Ngũ, và đứng lên phát biểu truyền cảm hứng!
+F00156	Được rồi, nghe nào!
+F00157	Họ có tài ăn nói, ai cũng thấy được truyền cảm hứng và tràn đầy sinh lực!
+F00158	Cả Đội Ngũ nhận {1} trong {2} vòng.
+F00159	Bài phát biểu khá dài, nhưng ai cũng hiểu tấm lòng.
+F00160	Nghe nói tắm nước băng tan đang là mốt! {0} nghĩ mọi người nên thử.
+F00161	Được rồi, thử nào!
+F00162	Tôi không chắc lắm...
+F00163	Wow! Tuyệt thật, ai cũng thấy sảng khoái!
+F00164	Hơi lạnh quá so với ý mọi người. Cả Đội Ngũ mất chút Thể Lực.
+F00165	Nhưng {0} lại thích! Họ nhận thêm Thể Lực!
+F00166	{0} chán quá nên rút bộ bài từ túi ra, ai muốn chơi nào?
+F00167	Chơi luôn!
+F00168	Để lúc khác.
+F00169	Ai cũng say mê và có kỷ niệm vui, lúc nào chơi lại nhé! Tất cả được {1} trong {2} vòng.
+F00170	Cũng khá vui, nhưng {0} cứ thắng hoài. Họ được {1} trong {2} vòng.
+F00171	Những người khác thì mệt.
+F00172	Hóa ra {0} ăn gian, làm hỏng cả ván của mọi người. Họ sẽ bị {1} trong {2} vòng.
+F00173	{0} sắp quản trò Bản Đồ và MOAB! Bạn có muốn tạo nhân vật không?
+F00174	Chơi luôn! Nhân vật của tôi sẽ là Khỉ Giả Kim.
+F00175	Tôi chơi thứ mình biết, nhân vật của tôi sẽ là Khỉ Cao Bồi!
+F00176	Được rồi, thử chơi Khỉ Bắn Keo xem.
+F00177	Thôi, không phải gu của tôi.
+F00178	Nhân vật Khỉ Giả Kim của bạn càn quét lũ Bloon bằng những pha chế khéo léo! Đội Ngũ nhận {1} trong {2} vòng chiến đấu.
+F00179	Nhân vật Khỉ Giả Kim của bạn đánh mạnh, nhưng bạn cứ suýt đánh trúng đồng đội thay vì Bloon! Đội Ngũ nhận {1} trong {2} vòng chiến đấu.
+F00180	Nhân vật Khỉ Cao Bồi giống hệt bạn, một tay súng thiện xạ! Đội Ngũ thấy được truyền cảm hứng. Họ nhận {1} trong {2} vòng chiến đấu.
+F00181	Nhân vật Khỉ Cao Bồi của bạn cứ bắn trượt và cuối cùng cả nhóm bị Bloon tràn ngập. Đội Ngũ nhận {1} trong {2} vòng chiến đấu.
+F00182	Nhân vật Khỉ Bắn Keo của bạn là hỗ trợ tuyệt vời, làm chậm Bloon để dễ đánh hơn! Đội Ngũ nhận {1} trong {2} vòng chiến đấu.
+F00183	Bạn quên mất vài kỹ năng hữu ích của nhân vật Khỉ Bắn Keo nên chẳng giúp được mấy. Đội Ngũ nhận {1} trong {2} vòng chiến đấu.
+F00184	Lúc đang nghỉ ngơi quanh lửa trại, {0} tìm thấy một lọ thuốc cũ phủ bụi. Bạn nghĩ sao?
+F00185	Uống đi!
+F00186	Không, đi ngủ đi!
+F00187	Bạn kinh ngạc nhìn {0} nhận {1} trong {2} vòng.
+F00188	Úi! {0} bị {1}
+F00189	Hừ, thất vọng ghê, {0} chẳng bị gì cả
+F00190	{0} tìm thấy một chai bí ẩn dán nhãn "Xáo Trộn" và phân vân có nên uống không.
+F00191	Tất nhiên! Ai từ chối nổi chú Khỉ đó chứ?
+F00192	Thôi, chắc không phải ý hay.
+F00193	Nét tính cách của {0} bị xáo trộn ngẫu nhiên! Vui ghê!
+F00194	{0} đang khủng hoảng tuổi trung niên và nghĩ nên thay đổi gì đó, bạn nghĩ sao?
+F00195	Đổi đi!
+F00196	Bạn như bây giờ là tốt rồi.
+F00197	{0} thay đổi nét tính cách, họ thấy mình như một chú khỉ hoàn toàn mới!
+F00198	{0} và {1} đang cãi nhau xem ai nhìn được xa hơn.
+F00199	Đứng về phía {0}.

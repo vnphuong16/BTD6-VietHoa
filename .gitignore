@@ -1,0 +1,15 @@
+# Dữ liệu gốc của game (bản quyền Ninja Kiwi), tạo lại bằng tools\btd6.ps1 extract / export
+/backup/
+/extracted/
+/translate/en/
+
+# Sản phẩm build
+/bin/
+/output/
+/dist/
+
+# Nháp, báo cáo
+/work/
+
+# Cấu hình riêng của từng máy
+/.claude/settings.local.json

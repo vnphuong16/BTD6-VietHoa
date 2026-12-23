@@ -1,0 +1,400 @@
+E11452	RBE {0}
+E11453	Vòng {0} - nhóm {1} - ×{2}
+E11454	RBE {0} mỗi con - id {1}
+E11455	giá trị {0}
+E11456	Không có mod nào trên tham số này.
+E11457	{0} mod trên tham số này.
+E11458	Nhóm tháp:
+E11459	Thuộc Tính
+E11460	Biểu Tượng Nâng Cấp
+E11461	Chọn Biểu Tượng Nâng Cấp
+E11462	Chọn biểu tượng hiển thị cho nâng cấp này.
+E11463	Chọn Hình Tháp
+E11464	Tham Số Vũ Khí
+E11465	Đạn
+E11466	Chọn Hình Đạn
+E11467	Phát Xạ:
+E11468	Vũ Khí
+E11469	Đòn Đánh
+E11470	Tham Số Kỹ Năng
+E11471	Tháp Phụ
+E11472	Chiến Đấu
+E11473	Vũ Khí
+E11474	Kỹ Năng
+E11475	Chọn Chân Dung Tháp
+E11476	Chọn chân dung hiển thị cho tháp này.
+E11477	Có Thể Bắn Nổ Gì
+E11478	Loại Bloon
+E11479	Sát Thương Theo Thời Gian
+E11480	Chọn Hình Hiệu Ứng
+E11481	Tỉ Lệ Tùy Chỉnh
+E11482	Sát Thương Theo Thời Gian (Gắn Thẻ)
+E11483	Sát Thương Theo Thời Gian (Tùy Chỉnh)
+E11484	Tự Tìm Mục Tiêu
+E11485	Vòng Cung Ngẫu Nhiên
+E11486	Vòng Cung
+E11487	Song Song
+E11488	Phát Xạ ({0})
+E11489	Tạo Đạn Khi...
+E11490	Hết Hạn
+E11491	Va Chạm
+E11492	Nhặt
+E11493	Hết Xuyên
+E11494	Tỉ Lệ Hết
+E11495	Khoảng Cách Thời Gian
+E11496	Va Vật Cản
+E11497	Khi {0}: Tạo Đạn
+E11498	Đạn Phụ
+E11499	Hiệu Ứng Đạn Phụ
+E11500	Làm Chậm
+E11501	Keo
+E11502	Đóng Băng
+E11503	Đẩy Lùi
+E11504	Sát Thương Thêm
+E11505	Sát Thương Thêm lên {0}
+E11506	Tăng Sức Tháp Gần Đó
+E11507	Giúp Chúng Bắn Nổ
+E11508	Giúp {0} Bắn Nổ Thêm Bloon
+E11509	Cho {0} {1}
+E11510	Tốc Độ Đánh
+E11511	Xuyên
+E11512	Phát Hiện Ngụy Trang
+E11513	Tốc Độ Đạn
+E11514	Thời Gian Tồn Tại Đạn
+E11515	Bán Kính Đạn
+E11516	Miễn Nhiễm Choáng
+E11517	Kỹ Năng Nhanh Hơn
+E11518	Hệ Số Tầm
+E11519	Tầm Cộng Thêm
+E11520	Tầm
+E11521	Tháp Gần Đó
+E11522	Tháp {0} Gần Đó
+E11523	{0} (Chỉ Paragon)
+E11524	Nảy Giữa Các Bloon
+E11525	Thổi Lùi
+E11526	Hồi Xuyên
+E11527	Đánh Trúng Bloon Lần Nữa
+E11528	Lột Bỏ Thuộc Tính Bloon
+E11529	Lột Bỏ
+E11530	Tiền Khi Nổ
+E11531	Bắn Loạt
+E11532	Tản Ngẫu Nhiên
+E11533	Tốc Độ Bắn Nhanh Nhất
+E11534	Tiền Khi Trúng
+E11535	Sát Thương Thêm lên MOAB
+E11536	Sát Thương Thêm lên Gốm
+E11537	Sát Thương Thêm lên Gia Cố
+E11538	Sát Thương Thêm lên Ngụy Trang
+E11539	Sát Thương Thêm lên Chì
+E11540	Bắn Đơn
+E11541	Bắn Có Ngắm
+E11542	Xoay Về Mục Tiêu
+E11543	Bộ Phận Nhìn
+E11544	Bộ Phận Nhìn Khi Tấn Công
+E11545	Liên Kết Tri Thức
+E11546	Vũ Khí Phi Tiêu
+E11547	Đòn Phi Tiêu
+E11548	Thực Thể
+E11549	Bộ Biến Đổi
+E11550	{0} (tắt)
+E11551	Bật
+E11552	Tắt
+E11553	Chọn loại cho ô này.
+E11554	Thêm Hiệu Ứng
+E11555	Chọn hiệu ứng để thêm. Hiệu ứng đã có sẽ bị làm mờ.
+E11556	Trường
+E11557	Xóa mọi mục khỏi danh sách
+E11558	Đặt Lại Danh Sách
+E11559	Đặt lại mọi thay đổi của danh sách này về mặc định?
+E11560	Tìm/Mã Mod...
+E11561	Mod Của Tôi
+E11562	Kiểm Duyệt Mod
+E11563	Chưa thể chia sẻ mod này.
+E11564	Chia sẻ lại khi đồng hồ đếm ngược xong.
+E11565	Mod Của {0}
+E11566	Không tải được phiên bản đã xuất bản. Kiểm tra kết nối và thử lại.
+E11567	g
+E11568	{0} giây
+E11569	Sửa lần cuối vừa xong
+E11570	Sửa lần cuối {0} giờ trước
+E11571	Sửa lần cuối hôm qua
+E11572	Sửa lần cuối {0} ngày trước
+E11573	Sửa lần cuối tuần trước
+E11574	Sửa lần cuối {0} tuần trước
+E11575	Sửa lần cuối tháng trước
+E11576	Sửa lần cuối {0} tháng trước
+E11577	TIẾP TỤC - SỬA LẦN CUỐI vừa xong
+E11578	TIẾP TỤC - SỬA LẦN CUỐI {0} giờ trước
+E11579	TIẾP TỤC - SỬA LẦN CUỐI hôm qua
+E11580	TIẾP TỤC - SỬA LẦN CUỐI {0} ngày trước
+E11581	TIẾP TỤC - SỬA LẦN CUỐI tuần trước
+E11582	TIẾP TỤC - SỬA LẦN CUỐI {0} tuần trước
+E11583	TIẾP TỤC - SỬA LẦN CUỐI tháng trước
+E11584	TIẾP TỤC - SỬA LẦN CUỐI {0} tháng trước
+E11585	Vòng {0} - {1}
+E11586	Mod này cần phiên bản game mới hơn.
+E11587	Tầm tháp
+E11588	{0} theo tầm tháp
+E11589	Đã liên kết: Tầm đánh bằng tầm của tháp. Tháp có tầm toàn bản đồ có thể đánh toàn bản đồ.\\nChưa liên kết: Tầm đánh có thể đặt riêng với tầm của tháp. Vòng tròn trong trận luôn hiển thị tầm của tháp.\\nVũ khí mới mặc định được liên kết. Đòn đánh từ tháp khác dùng tầm tháp cũng mặc định được liên kết.
+E11590	Trang Trí
+E11591	Vũ Khí {0}
+E11592	Đặt lại {0}?
+E11593	Ngắm
+E11594	{0}, thay đổi chưa xuất bản
+E11595	Bộ vòng của chế độ
+E11596	Sao Chép Toàn Bộ Báo Cáo
+E11597	Chọn vòng để chơi.
+E11598	Tỉ Lệ Đặt
+E11599	Kích Thước Tháp
+E11600	Bị Choáng
+E11601	Bị Đóng Băng
+E11602	Không có mod.
+E11603	Mod không có manifest.
+E11604	Mod không có id.
+E11605	Mod không có tên.
+E11606	Mod không có thay đổi nào.
+E11607	Bộ nhớ tạm không chứa JSON mod hợp lệ.\\n{0}
+E11608	<b>Thiếu Mod</b>\\n\\nBản lưu này cần những mod chưa được cài:\\n{0}\\n\\nCài chúng rồi tiếp tục trận.
+E11609	<b>Mod Đang Tắt</b>\\n\\nTrận này chơi với những mod đang tắt trên thiết bị này:\\n{0}
+E11610	<b>Thiếu Mod</b>\\n\\nBản lưu này cần phiên bản mod chưa tải về được:\\n{0}
+E11611	- {0}
+E11612	<b>Mod Không Thể Chơi</b>\\n\\nBản lưu này cần những mod mà phiên bản game này không chơi được:\\n{0}\\n\\nCập nhật game hoặc mod, rồi tiếp tục trận.
+E11613	<b>Thiếu Nội Dung</b>\\n\\nThử thách này chơi với nội dung chưa tải về được:\\n{0}
+E11614	Thử mod Bloons TD 6 tùy chỉnh này nhé!
+E11615	Bạn được mời thử mod có mã: {0}
+E11616	Nhân Bản Tháp
+E11617	Mod này có lỗi và không thể chơi.
+E11618	Kiểu:
+E11619	Chữ Khỉ
+E11620	Màu Chữ:
+E11621	Màu Viền Chữ:
+E11622	Máu
+E11623	Tốc Độ
+E11624	Bán Kính
+E11625	Sát Thương Lọt Qua
+E11626	Hướng Theo Đường
+E11627	Sắc Nhọn
+E11628	Nổ
+E11629	Đóng Băng
+E11630	Năng Lượng
+E11631	Chậm
+E11632	Giai Đoạn {0}
+E11633	Lặp Lại Giai Đoạn Đầu
+E11634	Một Giai Đoạn Mỗi Đòn
+E11635	Số Giây Giữa Các Lần Dùng
+E11636	Dùng Khi Xuất Hiện
+E11637	Hệ Số Sát Thương Nhận
+E11638	Hệ Số Tiền Nhận
+E11639	Hệ Số Tầm Tháp Gần Đó
+E11640	Số Lượng Sinh Ra
+E11641	Sinh Ra Trong Số Giây
+E11642	Khoảng Cách Sinh Phía Trước
+E11643	Phần Trăm Máu Của Bản Thân
+E11644	Ghi Đè Máu
+E11645	Số Giây Giữa Các Lần Sinh
+E11646	Kích Thước Nhóm Đầu
+E11647	Bloon Sinh Ra Chung Miễn Nhiễm
+E11648	Hệ Số Tốc Độ
+E11649	Giây
+E11650	Khoảng Cách
+E11651	Hoàn Lại Sau
+E11652	Lượng Hồi
+E11653	Phần Trăm Hồi
+E11654	Phần Trăm Thêm Mỗi Đầu Lâu
+E11655	Máu Giáp
+E11656	Tốc Độ Khi Có Giáp
+E11657	Máu Khiên
+E11658	Số Giây Choáng
+E11659	Hệ Số Choáng Paragon
+E11660	Chặn Bán
+E11661	Hệ Số Tốc Độ Lướt
+E11662	Khoảng Cách Lướt
+E11663	Tốc Độ Cầu Lửa
+E11664	Số Giây Vũng Dung Nham
+E11665	Bán Kính Vũng Dung Nham
+E11666	Đứng Yên Trong Số Giây
+E11667	Không Thể Bị Sát Thương
+E11668	Sát Thương Đạn
+E11669	Xuyên Của Đạn
+E11670	Kích Thước Đạn
+E11671	Xuyên Tối Đa Của Đạn
+E11672	Thời Gian Bay Của Đạn
+E11673	Bloon Đóng Băng
+E11674	Bloon Thủy Tinh
+E11675	Sát Thương Mỗi Nhịp
+E11676	Khoảng Cách Nhịp (giây)
+E11677	Thời Lượng Hiệu Ứng
+E11678	Sát Thương Đòn Đầu
+E11679	Xoay Hiệu Ứng Theo Bloon
+E11680	Sát Thương Khi Nổ
+E11681	Lan Sang Bloon Con
+E11682	Kiểu Sát Thương Lửa
+E11683	Hệ Số Sát Thương
+E11684	Sát Thương Thưởng
+E11685	Khoảng Cách Bám Theo
+E11686	Tốc Độ Xoay
+E11687	Góc Tìm Tối Đa
+E11688	Đổi Sang Mục Tiêu Mới
+E11689	Liên Tục Tìm Lại
+E11690	Bỏ Qua Giới Hạn Góc Tìm
+E11691	Hủy Khi Va Chạm
+E11692	Dùng Thời Gian Tồn Tại Làm Khoảng Cách
+E11693	Số Lượng Đạn
+E11694	Góc Tản
+E11695	Độ Lệch Góc
+E11696	Góc Ngẫu Nhiên
+E11697	Độ Lệch Khởi Đầu
+E11698	Độ Dài Tản
+E11699	Khoảng Cách Sinh (giây)
+E11700	Phạm Vi Sinh
+E11701	Khoảng Cách Xuyên
+E11702	Độ Trễ Tối Thiểu (giây)
+E11703	Tốc Độ Khi Bị Làm Chậm
+E11704	Kéo Dài Bao Lâu
+E11705	Độ Mạnh Keo
+E11706	Không Cộng Dồn
+E11707	Bộ Đếm Không Đặt Lại
+E11708	Thời Gian Bị Đóng Băng
+E11709	Tốc Độ Khi Đóng Băng
+E11710	Cơ Hội Đóng Băng
+E11711	Có Thể Đóng Băng MOAB
+E11712	Trùm Không Thể Bị Đóng Băng
+E11713	Dùng Cơ Hội Đóng Băng
+E11714	Tiền Tối Đa
+E11715	Hệ Số Tiền
+E11716	Nhân Đôi Bởi Tăng Tiền
+E11717	Đẩy Bloon Nhỏ
+E11718	Đẩy Bloon Lớn
+E11719	Đẩy MOAB
+E11720	Thời Gian Đẩy
+E11721	Khoảng Cách Đẩy
+E11722	Đẩy BFB
+E11723	Đẩy DDT
+E11724	Đẩy ZOMG
+E11725	Chỉ Đẩy Khi Gây Sát Thương
+E11726	Hệ Số Tầm Thêm
+E11727	Tầm Cộng Thêm
+E11728	Hệ Số Tốc Độ Đánh Thêm
+E11729	Sát Thương Cộng Thêm
+E11730	Xuyên Cộng Thêm
+E11731	Tốc Độ Hồi Kỹ Năng
+E11732	Hệ Số Tăng Sức
+E11733	Bán Kính Tăng Sức
+E11734	Phủ Toàn Bản Đồ
+E11735	Dùng Bán Kính Tăng Sức
+E11736	Tăng Sức Cả Bản Thân
+E11737	Tầm Thêm Được Cho
+E11738	Tốc Độ Đánh Thêm Được Cho
+E11739	Xuyên Thêm Được Cho
+E11740	Sát Thương Thêm Được Cho
+E11741	Chỉ Tăng Sức Tháp Gần Nhất
+E11742	Tầm Nảy
+E11743	Số Lần Nảy Tối Đa
+E11744	Độ Trễ Giữa Các Lần Nảy (giây)
+E11745	Hết Hạn Khi Không Có Gì Trong Tầm
+E11746	Khoảng Cách Nhỏ Nhất
+E11747	Khoảng Cách Lớn Nhất
+E11748	Cơ Hội
+E11749	Ảnh Hưởng MOAB
+E11750	Khoảng Cách Hồi (giây)
+E11751	Nhanh Hơn Theo Tốc Độ Đánh
+E11752	Thời Gian Giữa Các Đòn (giây)
+E11753	Thời Gian Tồn Tại Vũng (giây)
+E11754	Thời Gian Tồn Tại Vũng Khi Trượt (giây)
+E11755	Bán Kính Vũng Khi Trượt
+E11756	Xuyên Của Vũng
+E11757	Chỉ Khi Gây Sát Thương
+E11758	Tiền Mỗi Lần Nổ
+E11759	Kéo Dài Bao Lâu (giây)
+E11760	Số Phát Mỗi Loạt
+E11761	Thời Gian Giữa Các Phát (giây)
+E11762	Luôn Bắn Hết Cả Loạt
+E11763	Sát Thương Chí Mạng
+E11764	Số Phát Ít Nhất Giữa Các Lần Chí Mạng
+E11765	Số Phát Nhiều Nhất Giữa Các Lần Chí Mạng
+E11766	Sát Thương Chí Mạng Lan Sang Bloon Con
+E11767	Góc Nhỏ Nhất
+E11768	Góc Lớn Nhất
+E11769	Thời Gian Ngắn Nhất Giữa Các Phát (giây)
+E11770	Giá Tiền Khỉ
+E11771	Điểm Nhóm Cần Thiết
+E11772	Dùng Được Giữa Các Vòng
+E11773	Tốc Độ Đánh Của Tháp
+E11774	Mạng Được Hồi
+E11775	Hệ Số Tốc Độ Đánh
+E11776	Thể Lực
+E11777	Phần Trăm Thể Lực Tối Đa
+E11778	Giá Đặt
+E11779	Kích Thước Đặt
+E11780	Tầm Toàn Bản Đồ
+E11781	Bỏ Qua Vật Cản
+E11782	Chặn Bán
+E11783	Bỏ Qua Choáng
+E11784	Giá Nâng Cấp
+E11785	Tầm Đánh
+E11786	Tốc Độ Bắn
+E11787	Hồi Kỹ Năng
+E11788	Số Lần Dùng Tối Đa / Vòng
+E11789	Lượt Thưởng
+E11790	Thiết bị này chưa kết nối internet. Kết nối internet rồi thử lại.
+E11791	Tải xuống có thể thất bại vì:\\n- kết nối internet chậm hoặc bị ngắt\\n- máy chủ đang bận\\n- người tạo đã gỡ nó\\n\\nKiểm tra kết nối rồi thử lại.
+E11792	Chia Sẻ Mod:
+E11793	Thông Tin Mod:
+E11794	Chưa có gì để chia sẻ. Hãy thay đổi mod này trước.
+E11795	Nội Dung:
+E11796	Mod này có chữ không được phép. Sửa nó để chia sẻ mod này.
+E11797	Mod này đã có trên thiết bị với tên "{0}".
+E11798	Hoàn Tác
+E11799	Làm Lại
+E11800	Thêm Chữ
+E11801	Màu Nền:
+E11802	Lật Dọc
+E11803	Lật Ngang
+E11804	Đưa Lên Trước
+E11805	Đưa Ra Sau
+E11806	Thay Thế
+E11807	Chưa có gì!\\nThêm nhãn dán hoặc chữ để bắt đầu.
+E11808	Xanh Nước
+E11809	Chuyển Sắc
+E11810	Vui lòng chọn chữ phù hợp hơn
+E11811	Xem Trước:
+E11812	Đổ Bóng
+E11813	Kiểu
+E11814	Màu Nhãn Dán:
+E11815	Màu Viền:
+E11816	Hình Ảnh Game
+E11817	Tiền Tệ
+E11818	Biểu Cảm
+E11819	Yêu Thích
+E11820	Gần Đây
+E11821	Yêu Thích
+E11822	Thêm Hình Bản Đồ
+E11823	Xóa Hình Bản Đồ
+E11824	Chọn bản đồ
+E11825	Khác
+E11826	Bản Đồ Vuông
+E11827	Bạn có thể giữ tối đa {0} nhãn dán yêu thích. Bỏ yêu thích vài cái để thêm cái mới.
+E11828	Đã nhập mod. Một số tên không được phép nên đã dùng tên mặc định.
+E11829	Mở Khóa Trung Tâm Sáng Tạo
+E11830	Tạo và Chia Sẻ nội dung tùy chỉnh!
+E11831	Là người sáng tạo, nội dung bạn xuất bản có thể nhận Tán Thưởng từ người chơi khác! Đăng ký tại Nexus.gg làm người sáng tạo chính thức để nhận phần chia từ Tán Thưởng.
+E11832	Bạn từng muốn sửa các yếu tố cốt lõi của Bloons TD 6? Vậy Hệ Thống Mod dành cho bạn! Thoải mái thử nghiệm, tạo đủ kiểu kết hợp kỳ quặc, và bật mod để chơi trong các trận của riêng bạn.
+E11833	Tự tạo thử thách bằng cách kết hợp luật, bản đồ, độ khó và các giới hạn khác.
+E11834	Hành Trình giống thử thách, nhưng trải dài cả chuyến hải trình qua nhiều đảo, mỗi đảo một thử thách riêng! Người chơi chọn thủy thủ đoàn trước khi ra khơi, và đoàn đó đi cùng họ tới cuối.
+E11835	Bạn biết chúng mà! Bạn thấy chúng mỗi lần ra trận chống Bloon. Tự tạo bản đồ, đặt vật cản, hiệu ứng và nhiều hơn nữa, rồi chia sẻ với cộng đồng Bloons TD 6!
+E11836	Khám phá nhiều chế độ sáng tạo để tùy biến trải nghiệm Bloons TD 6, chia sẻ với cộng đồng, và nhận cả Tán Thưởng nữa! Trở thành người sáng tạo ngay hôm nay!
+E11837	Xem Mod
+E11838	Từ Chối Mod Này
+E11839	Xóa Mod Này
+E11840	Duyệt Mod Này
+E11841	Tên mod
+E11842	Mô tả
+E11843	Chữ biểu tượng
+E11844	Tên phần đã thêm
+E11845	Tên tháp
+E11846	Tên bộ vòng
+E11847	Trùng bộ lọc từ
+E11848	Mod đang tải.
+E11849	Mod này không tải được. Nhấn vào đây để thử lại.
+E11850	Cuộn xuống cuối văn bản để duyệt mod.
+E11851	Đánh dấu từng mục chữ khi đã đọc: xong {0} trên {1}.

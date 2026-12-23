@@ -1,0 +1,400 @@
+E03064	Chế Độ Hộp Cát
+E03065	Máy mô phỏng Bloon của Tiến sĩ Khỉ đã sẵn sàng! Ở đây bạn có thể thử mọi tổ hợp Khỉ và thả Bloon, thậm chí cả những vòng cụ thể vào chúng.
+E03066	Sức Mạnh Tối Thượng
+E03067	Khỉ Cấp 5 là mạnh nhất trong game. Bạn chỉ có thể có một con mỗi nhánh trên sân cùng lúc.
+E03068	Z.O.M.G.
+E03069	Chắc đây là thứ to nhất mà lũ Bloon có thể thả vào ta rồi nhỉ? Đúng không...?
+E03070	B.A.D.
+E03071	Đây là Phi Thuyền Diệt Vong Khổng Lồ. Nó to, chậm và cực kỳ khó hạ gục.
+E03072	Đăng nhập!
+E03073	Đăng nhập Ninja Kiwi Cloud để sao lưu tiến trình!
+E03074	Cảnh báo! Bloon Ngụy Trang!
+E03075	Thêm Bloon Ngụy Trang đang tới - bạn phải chuẩn bị phòng thủ! Có nhiều cách bắn nổ Bloon Ngụy Trang, hãy thử các nâng cấp sau: Khỉ Phi Tiêu - Thị Lực Tăng Cường hoặc Khỉ Bắn Tỉa - Kính Nhìn Đêm. Tìm các nâng cấp khác có biểu tượng Bloon Ngụy Trang.
+E03076	Nâng Cấp Khỉ Của Bạn!
+E03077	Bạn đã mở khóa vĩnh viễn Nâng Cấp Khỉ nhưng vẫn cần áp dụng chúng cho Khỉ mỗi trận. {INPUT_TYPE} một Khỉ ngay để nâng cấp.
+E03078	Đồng hồ bắt đầu khi bạn nhấn chơi. Gửi vòng tiếp theo sớm để cải thiện thời gian nhưng hãy cẩn thận! Trận đua không được lưu nên đừng thoát giữa chừng. Thời gian tốt nhất sẽ thắng trên bảng xếp hạng toàn cầu - chúc may mắn!
+E03079	C.H.I.M.P.S.
+E03080	Bài kiểm tra thực sự của bậc thầy BTD. Không Tiếp Tục, không mất Mạng, không Thu Nhập, không Tri Thức Khỉ, không Vật Phẩm, không Bán.
+E03081	Giảm Phát
+E03082	Bắt đầu ở vòng {0} với {1} tiền, nhưng bạn không kiếm thêm được đồng nào.
+E03083	Tận Thế Bóng
+E03084	Các đợt Bloon ngày càng dày, không nghỉ cuối mỗi vòng. Bạn trụ được bao xa? \\nLưu ý: ván đã lưu sẽ bắt đầu ngay khi bạn nhấn Chơi.
+E03085	Chơi Tự Do!
+E03086	Đây là chế độ chơi tự do và luật đã thay đổi! Càng đi xa, Bloon càng mạnh và nhanh hơn. Hãy chơi lâu nhất có thể!
+E03087	Bất Khả Phá
+E03088	Bất Khả Phá sẽ thử thách kỹ năng bắn nổ Bloon của bạn tới giới hạn. Một số luật và độ khó của chơi tự do sẽ áp dụng ở các vòng sau. Chúc may mắn!
+E03089	Nửa Tiền
+E03090	Nửa tiền khởi đầu, tiền cuối vòng và mọi nguồn thu nhập. CHÚ Ý: Thả Tiền và Tiếp Tục cũng chỉ còn một nửa!
+E03091	Đã khóa: bạn cần mở khóa ít nhất một tháp
+E03092	Sự Kiện Hành Trình!
+E03093	Chào mừng! Mỗi Hành Trình là một chuỗi bản đồ và thử thách liên kết với phần thưởng Cúp và nhiều thứ khác! Luật chính:\\n• Mạng được dùng chung cho mọi bản đồ\\n• Khi đã bắt đầu Hành Trình, bạn không thể đổi Thủy Thủ Đoàn hay độ khó trừ khi Chơi Lại\\n• Nhận Cúp và phần thưởng khác sau khi thắng bản đồ cuối\\n• Phần thưởng Cúp không cộng dồn - Hành Trình Khó có nhiều Cúp nhất
+E03094	3500 Tiền Khỉ đang giảm giá!
+E03095	16000 Tiền Khỉ đang giảm giá!
+E03096	10 Khỉ Cấp 3 đang giảm giá!
+E03097	Tăng Máu Gốm
+E03098	Giảm Máu Gốm
+E03099	Tăng Tốc Độ Bloon
+E03100	Giảm Tốc Độ Bloon
+E03101	Tắt Tri Thức Khỉ
+E03102	Khỉ Bị Loại
+E03103	Tăng Máu MOAB
+E03104	Giảm Máu MOAB
+E03105	Tắt Bán
+E03106	Tắt Vật Phẩm
+E03107	Không Tiếp Tục
+E03108	Thử thách của bạn có các thay đổi ảnh hưởng lối chơi, việc này sẽ xóa tiến trình lưu trong trận hiện tại
+E03109	Không Giới Hạn
+E03110	Mặc Định
+E03111	Đang tải...
+E03112	Đang tạo...
+E03113	Nhập Mã
+E03114	Có lỗi khi chia sẻ thử thách này
+E03115	Có lỗi khi gửi thử thách này
+E03116	Có lỗi khi tải thử thách này
+E03117	Trình Tạo Thử Thách mở khóa ở Cấp {0}
+E03118	Tạo Thử Thách
+E03119	Chơi Thử Thách
+E03120	Sửa Thử Thách
+E03121	Chia Sẻ
+E03122	Chia Sẻ Thử Thách:
+E03123	Gửi
+E03124	Mã Thử Thách:
+E03125	Nhập Mã Thử Thách:
+E03126	Mẫu Gửi Thử Thách
+E03127	Gửi thử thách của bạn cho Ninja Kiwi để được xem xét làm Thử Thách Hằng Ngày hoặc Nâng Cao sau này
+E03128	Đòn Hiểm Thứ Sáu
+E03129	Ẩn Danh
+E03130	Trình Tạo Thử Thách
+E03131	Hoàn Tác
+E03132	Đặt Lại
+E03133	Ngẫu Nhiên
+E03134	Độ Khó:
+E03135	Chế Độ Chơi:
+E03136	Tiền Khởi Đầu:
+E03137	Mạng Khởi Đầu:
+E03138	Mạng Tối Đa:
+E03139	Vòng Bắt Đầu:
+E03140	Vòng Kết Thúc:
+E03141	Khỉ Bị Loại
+E03142	Khỉ Được Dùng
+E03143	Số Khỉ Tối Đa:
+E03144	Thêm
+E03145	Tốc Độ Bloon
+E03146	Tốc Độ MOAB
+E03147	Máu Gốm
+E03148	Máu MOAB
+E03149	Vật Phẩm:
+E03150	Bán:
+E03151	Tri Thức Khỉ:
+E03152	Tiếp Tục:
+E03153	Bạn đã gửi thử thách này rồi
+E03154	Để chia sẻ thử thách, bạn phải chứng minh nó khả thi bằng cách tới được màn hình chiến thắng ở chế độ thử!
+E03155	Tăng Tốc Độ MOAB
+E03156	Giảm Tốc Độ MOAB
+E03157	Vui lòng chọn tên Thử Thách phù hợp hơn
+E03158	Chúc mừng! Giờ bạn có thể chia sẻ thử thách với người khác!
+E03159	Thử thách này được tạo ở phiên bản {0} và có thể không còn hoàn thành được nữa
+E03160	Thử thách này được tạo ở phiên bản game mới hơn, vui lòng cập nhật phiên bản mới nhất để chơi
+E03161	Cảm ơn bạn đã gửi và giúp Bloons TD6 hay hơn nữa! Mong sẽ thấy thử thách của bạn trong danh sách luân phiên nếu được chọn!
+E03162	Toàn Ngụy Trang
+E03163	Toàn Tái Sinh
+E03164	Mọi Bloon không phải MOAB đều là Ngụy Trang
+E03165	Mọi Bloon không phải MOAB đều là Tái Sinh
+E03166	Luật
+E03167	Điều Chỉnh
+E03168	Giới Hạn Nhánh
+E03169	Giới Hạn Nâng Cấp
+E03170	Giới Hạn
+E03171	Áp dụng các giới hạn này cho mọi Tháp Khỉ có sẵn?
+E03172	Đặt lại mọi Tháp Khỉ có sẵn về 5-5-5?
+E03173	Giới Hạn Tháp
+E03174	Áp Dụng Tất Cả
+E03175	Đặt Lại Tất Cả
+E03176	Tốc Độ Tái Sinh
+E03177	Ghép Trận Nhanh
+E03178	Tạo Trận
+E03179	Vào Trận
+E03180	2 Người Chơi
+E03181	3 Người Chơi
+E03182	4 Người Chơi
+E03183	Chơi Chung
+E03184	Đang Tìm Trận...
+E03185	Nhập Mã:
+E03186	Người Chơi:
+E03187	Độ Khó Bản Đồ:
+E03188	Độ Khó Trận:
+E03189	Cài Đặt:
+E03190	Sao Chép Mã
+E03191	Riêng Tư
+E03192	Công Khai
+E03193	Thợ Xây Bậc Thầy
+E03194	Ít Mà Chất
+E03195	Bậc Thầy Bắn Nổ
+E03196	Kẻ Hòa Bình
+E03197	Kỹ Năng Diệt Trùm
+E03198	MOAB Nào Cơ?
+E03199	Khỉ Tài Phiệt
+E03200	Không Có Chuối Cho Bạn
+E03201	Người Kích Hoạt
+E03202	Đầy Năng Lượng
+E03203	Vua Khỉ Tức Thì
+E03204	Ngôi Sao Khỉ
+E03205	Số Tháp Đã Đặt
+E03206	Số Lần Bắn Nổ
+E03207	Tiền Đã Tạo
+E03208	MOAB Đã Nổ
+E03209	Kỹ Năng Đã Dùng
+E03210	Vật Phẩm Đã Dùng
+E03211	Khỉ Tức Thì Đã Dùng
+E03212	Vui lòng nhập mã hợp lệ
+E03213	Xin $
+E03214	${0} đã xin Tiền
+E03215	${0} đã gửi bạn ${1} Tiền
+E03216	Trận Nhanh
+E03217	Trận Vừa
+E03218	Trận Dài
+E03219	Trận đấu tiếp tục sau ...
+E03220	Trận đấu chơi lại sau ...
+E03221	Chơi tự do bắt đầu sau ...
+E03222	Phần thưởng Sự Kiện Sưu Tầm đã được mở hộp và nằm trong kho Khỉ Tức Thì của bạn!
+E03223	Đang đồng bộ với người chơi khác ...
+E03224	đã rời trận
+E03225	Sự Kiện Sưu Tầm đã kết thúc
+E03226	Trận đấu sắp bắt đầu ...
+E03227	Thợ Xây Bậc Thầy
+E03228	Ít Mà Chất
+E03229	Bậc Thầy Bắn Nổ
+E03230	Kẻ Hòa Bình
+E03231	Kỹ Năng Diệt Trùm
+E03232	MOAB Nào Cơ?
+E03233	Khỉ Tài Phiệt
+E03234	Không Có Chuối Cho Bạn
+E03235	Người Kích Hoạt
+E03236	Đầy Năng Lượng
+E03237	Vua Khỉ Tức Thì
+E03238	{0} Tháp Đã Đặt
+E03239	{0} Tháp Đã Đặt
+E03240	{0} Bloon Đã Nổ
+E03241	{0} Bloon Đã Nổ
+E03242	{0} MOAB Đã Nổ
+E03243	{0} MOAB Đã Nổ
+E03244	{0} Tiền Đã Tạo
+E03245	{0} Tiền Đã Tạo
+E03246	{0} Kỹ Năng Đã Dùng
+E03247	{0} Vật Phẩm Đã Dùng
+E03248	{0} Khỉ Tức Thì Đã Dùng
+E03249	Không tìm thấy trận
+E03250	Trận đã đầy
+E03251	Phiên bản game không tương thích, hãy thử cập nhật game.
+E03252	Không thể kết nối. Vui lòng kiểm tra kết nối internet.
+E03253	Mất Kết Nối
+E03254	Rất tiếc, trận của bạn đã mất kết nối. Vui lòng quay về menu chính.
+E03255	Đang tạo trận...
+E03256	Người tạo trận đã mất kết nối
+E03257	Cài đặt trận này chỉ chơi được ở Trận Riêng Tư
+E03258	Xây tháp khỉ trong khu vực màu xanh lá
+E03259	Tặng
+E03260	Đang chờ người chơi khác ...
+E03261	Đang kết nối lại trận ...
+E03262	Trận này không còn khả dụng
+E03263	Thám Tử Trưởng
+E03264	{0} Bloon Ngụy Trang Đã Nổ
+E03265	Kẻ Gặm Kim Loại
+E03266	{0} Bloon Chì Đã Nổ
+E03267	Thợ Diệt Khuẩn
+E03268	{0} Bloon Tái Sinh Đã Nổ
+E03269	Bốc Lửa
+E03270	{0} Bloon Gốm Đã Nổ
+E03271	Võ Sĩ BFB
+E03272	{0} BFB Đã Nổ
+E03273	Kẻ Chích Điện ZOMG
+E03274	{0} ZOMG Đã Nổ
+E03275	Kẻ Hủy Diệt DDT
+E03276	{0} DDT Đã Nổ
+E03277	Hào Phóng Nhất
+E03278	{0} Tiền đã tặng
+E03279	Thử Thách Hằng Ngày Chơi Chung
+E03280	Số Người Chơi
+E03281	Chia Bản Đồ
+E03282	Không thể vào trận, phát hiện không tương thích. Để được trợ giúp, truy cập https://ninja.kiwi/btd6_coop
+E03283	Phòng chờ không khả dụng
+E03284	Tạo hoặc vào một trận
+E03285	CHƠI CHUNG
+E03286	Hạng
+E03287	Tên Người Chơi
+E03288	Huy Hiệu
+E03289	Thời Gian Tốt Nhất
+E03290	Hạng 1
+E03291	Hạng 2
+E03292	Hạng 3
+E03293	Top {0}%
+E03294	Top 50
+E03295	Hết Bảng Xếp Hạng
+E03296	Hiển Thị Top {0} Người Chơi
+E03297	Kỹ Năng Kích Hoạt 1
+E03298	Kỹ Năng Kích Hoạt 2
+E03299	Kỹ Năng Kích Hoạt 3
+E03300	Kỹ Năng Kích Hoạt 4
+E03301	Kỹ Năng Kích Hoạt 5
+E03302	Kỹ Năng Kích Hoạt 6
+E03303	Kỹ Năng Kích Hoạt 7
+E03304	Kỹ Năng Kích Hoạt 8
+E03305	Kỹ Năng Kích Hoạt 9
+E03306	Kỹ Năng Kích Hoạt 10
+E03307	Kỹ Năng Kích Hoạt 11
+E03308	Kỹ Năng Kích Hoạt 12
+E03309	Thả Bloon Đỏ
+E03310	Thả Bloon Xanh Dương
+E03311	Thả Bloon Xanh Lá
+E03312	Thả Bloon Vàng
+E03313	Thả Bloon Hồng
+E03314	Thả Bloon Đen
+E03315	Thả Bloon Tím
+E03316	Thả Bloon Trắng
+E03317	Thả Bloon Chì
+E03318	Thả Bloon Ngựa Vằn
+E03319	Thả Bloon Cầu Vồng
+E03320	Thả Bloon Gốm
+E03321	Thả Bloon Thử Nghiệm
+E03322	Thả Bloon MOAB
+E03323	Thả Bloon BFB
+E03324	Thả Bloon ZOMG
+E03325	Thả Bloon DDT
+E03326	Thả Bloon BAD
+E03327	Khôi Phục Mặc Định
+E03328	Lưu Thay Đổi Phím Tắt?
+E03329	Chào!
+E03330	Giỏi lắm
+E03331	Sẵn sàng!
+E03332	Chậm thôi!
+E03333	Cảm ơn
+E03334	Treo máy
+E03335	Xin lỗi!
+E03336	Làm tốt lắm
+E03337	GG
+E03338	Chơi tự do
+E03339	Kinh tế
+E03340	Hiệu Ứng Đặt & Nâng Cấp Pháo Hoa Cyber Quincy
+E03341	Ai cũng biết hễ Quincy tới là có pháo hoa. Chỉ dành cho Cyber Quincy.
+E03342	Hiệu Ứng Đặt & Nâng Cấp Tia Nắng Adora
+E03343	Adora chắc chắn xứng đáng một màn xuất hiện thăng hoa. Chỉ dành cho Adora gốc.
+E03344	Hiệu Ứng Đặt & Nâng Cấp Thả Xe Tăng Churchill
+E03345	Không gì bằng 65 tấn Churchill tuyệt đỉnh lao thẳng vào trận. Chỉ dành cho Churchill gốc.
+E03346	Hiệu Ứng Đặt & Nâng Cấp Đèn Tiệc DJ Benjammin
+E03347	Đừng bao giờ cho DJ ra trận mà thiếu đèn tiệc rực rỡ. Chỉ dành cho DJ Benjammin.
+E03348	Hiệu Ứng Đặt & Nâng Cấp Nhảy Dù Striker Jones
+E03349	Mọi lính khỉ ngầu nhất đều tới bằng dù. Chỉ dành cho Striker Jones gốc.
+E03350	Thú Cưng Quincy, Bố Của Quincy
+E03351	Con của Quincy không trọn vẹn nếu thiếu Bố của Quincy.
+E03352	Thú Cưng Cáo Lửa Gwendolin
+E03353	Chú cáo lửa đáng yêu này không bao giờ rời xa Gwen.
+E03354	MOAB Bóng Bầu Dục
+E03355	MOAB có vẻ dễ chặn hơn khi trông như quả bóng bầu dục.
+E03356	BFB Pizza
+E03357	Cần gì khinh khí cầu quảng cáo khi BFB có thể làm bằng pizza?
+E03358	ZOMG Dưa Hấu
+E03359	Khiến bạn càng muốn đập nó ra hơn nữa.
+E03360	MOAB Kẻ Nghiền
+E03361	Không đánh lại được thì nhập hội luôn.
+E03362	MOAB Cá Nóc
+E03363	MOAB Cá Nóc đã phồng to trước cả khi bị nổ tung.
+E03364	Bloon Mắt Lồi
+E03365	Mắt lồi trông rất hợp với Bloon thường và Bloon lớp MOAB.
+E03366	DDT Cá Mập
+E03367	Đằng nào nó cũng sắp hạ bạn, thì DDT trông như vậy cũng được.
+E03368	Hiệu Ứng Nổ Hoa Giấy
+E03369	Khỉ của bạn càng yêu công việc khi có hiệu ứng nổ hoa giấy và âm thanh đặc biệt.
+E03370	BAD Piñata
+E03371	Không gì đáng sợ hơn một quả piñata tím khổng lồ, kèm hiệu ứng nổ kẹo.
+E03372	Hoạt Ảnh Quả Cầu Disco
+E03373	Thả một quả cầu disco làm lung linh mọi trận Chơi Chung. Không ảnh hưởng lối chơi nhưng DJ Benjammin rất thích.
+E03374	Hoạt Ảnh Pháo Hoa Giấy
+E03375	Bắn pháo hoa giấy trong bất kỳ trận Chơi Chung nào. Không ảnh hưởng lối chơi. Khỉ thầm vui hơn.
+E03376	Biểu Cảm Chữ Tuyệt Vời
+E03377	Nói với đồng đội Chơi Chung rằng họ chơi Tuyệt Vời, hoặc những gì bạn vừa làm thật Tuyệt Vời, nên họ phải biết ơn vì bạn đã hạ cố có mặt.
+E03378	Biểu Cảm Chữ Đúng Lúc
+E03379	Hô to Đúng Lúc cho những pha cứu thua! Dùng mỉa mai cũng cực hợp.
+E03380	Hiệu Ứng Âm Thanh Còi Báo Động
+E03381	Bật còi báo động để nhắc đồng đội Chơi Chung về thảm họa sắp tới! Hoặc là bạn cần đi làm cái bánh mì.
+E03382	Hoạt Ảnh Trái Tim
+E03383	Không gì thể hiện tình cảm với đồng đội tốt hơn những trái tim bay lơ lửng. Không ảnh hưởng lối chơi.
+E03384	Biểu Cảm Biểu Tượng Không Thả Tiền
+E03385	Khi bạn thật sự, thật sự không muốn Thả Tiền đầu trận. Hoặc dùng vào ngày nói ngược để được thả.
+E03386	Biểu Cảm Chữ Tại Sao?!
+E03387	Vì đôi khi, dù cố mấy, bạn vẫn phải hỏi.
+E03388	Hiệu Ứng Âm Thanh Còi Hơi
+E03389	Thật sự chẳng có lý do tốt nào để có cái này. Chỉ toàn lý do tệ, nhưng biết đâu lại vui...
+E03390	Biểu Cảm Chữ Mọi Thứ Vẫn Ổn
+E03391	Vô số dịp để bật cái này lên rồi chụp màn hình - chẳng cần trang tạo meme nữa.
+E03392	Biểu Cảm Biểu Tượng Dừng Lại
+E03393	Biển bát giác đỏ to chuyển động cho bạn cách bảo lũ Bloon dừng lại, hoặc bảo đồng đội dừng mấy nước đi kém sang.
+E03394	Biểu Cảm Biểu Tượng Nguy Hiểm
+E03395	Biển Nguy Hiểm chuyển động để cảnh báo thứ đáng sợ, kể cả những lựa chọn chưa xuất sắc lắm của đồng đội.
+E03396	Đặt Tên Khỉ
+E03397	Đặt tên cho một chú khỉ của mỗi loại Tháp Khỉ! Chú khỉ đầu tiên được đặt của mỗi loại sẽ là khỉ có tên và ghi lại thống kê trọn đời riêng! Sửa tên khỉ trong bảng Nâng Cấp trong trận, và xem thống kê qua Hồ Sơ ở Menu Chính.
+E03398	Pháo Hoa Cyber
+E03399	Tia Nắng Adora
+E03400	Thả Xe Tăng Churchill
+E03401	Đèn Tiệc DJ Ben
+E03402	Nhảy Dù Striker
+E03403	Bố Của Quincy
+E03404	Cáo Lửa Gwen
+E03405	MOAB Bóng Bầu Dục
+E03406	BFB Pizza
+E03407	ZOMG Dưa Hấu
+E03408	MOAB Kẻ Nghiền
+E03409	MOAB Cá Nóc
+E03410	Mắt Lồi
+E03411	DDT Cá Mập
+E03412	Hiệu Ứng Nổ Hoa Giấy
+E03413	BAD Piñata
+E03414	Quả Cầu Disco
+E03415	Pháo Hoa Giấy
+E03416	Chữ Tuyệt Vời
+E03417	Chữ Đúng Lúc
+E03418	Còi Báo Động
+E03419	Trái Tim
+E03420	Không Thả Tiền
+E03421	Chữ Tại Sao?!
+E03422	Còi Hơi
+E03423	Chữ Mọi Thứ Vẫn Ổn
+E03424	Dừng Lại
+E03425	Nguy Hiểm
+E03426	Đặt Tên Khỉ
+E03427	Máy Hát: Nhạc Chủ Đề - Bản Fiesta
+E03428	Chủ Đề - Fiesta
+E03429	Vừa chơi vừa quẩy với bản remix sôi động của Nhạc Chủ Đề Party Time.\\nBật nhạc qua Máy Hát trong Cài Đặt ở Menu Chính.
+E03430	Máy Hát: Khúc Ca Nắng Vàng - Bản Gameboy
+E03431	Khúc Ca - Gameboy
+E03432	Cùng ngược dòng về thời 8-bit với bản remix kiểu cổ điển của Khúc Ca Nắng Vàng.\\nBật nhạc qua Máy Hát trong Cài Đặt ở Menu Chính.
+E03433	Máy Hát: Lễ Hội Nhiệt Đới - Bản Complextro
+E03434	Lễ Hội - Complextro
+E03435	Khỉ rất mê nhịp complextro để bắn nổ, và bản remix Lễ Hội Nhiệt Đới không hề làm thất vọng.\\nBật nhạc qua Máy Hát trong Cài Đặt ở Menu Chính.
+E03436	Máy Hát: Bộ Lạc & Gian Truân - Bản Funk
+E03437	Bộ Lạc - Funk
+E03438	Nhiều khỉ thế này thì không thể thiếu chút funk. Diện cổ áo to, đeo dây chuyền vàng rồi bắn nổ theo bản remix sành điệu này.\\nBật nhạc qua Máy Hát trong Cài Đặt ở Menu Chính.
+E03439	Ảnh Đại Diện - Biker Bones
+E03440	Ảnh Đại Diện Biker Bones
+E03441	"Ta là sự báo thù của loài khỉ!"\\nĐặt ảnh đại diện qua khung ảnh đại diện ở Menu Chính.
+E03442	Ảnh Đại Diện - Khỉ Giả Kim Thuốc Biến Hình
+E03443	Ảnh Đại Diện Biến Hình
+E03444	Thuốc tốt nhất là thuốc mạnh.\\nĐặt ảnh đại diện qua khung ảnh đại diện ở Menu Chính.
+E03445	Ảnh Đại Diện - Druid Linh Hồn Rừng
+E03446	Ảnh Đại Diện Druid Rừng
+E03447	Thể hiện sự thanh thản của druid và hòa làm một với thiên nhiên.\\nĐặt ảnh đại diện qua khung ảnh đại diện ở Menu Chính.
+E03448	Ảnh Đại Diện - Bắt Lấy Chúng! Pat
+E03449	Ảnh Đại Diện Pat Fusty
+E03450	Chẳng gì thể hiện khỉ khổng lồ rõ hơn cái này.\\nĐặt ảnh đại diện qua khung ảnh đại diện ở Menu Chính.
+E03451	Ảnh Đại Diện - Ezili Góc Nghiêng
+E03452	Ảnh Đại Diện Ezili
+E03453	Ezili chưa bao giờ trông đẹp thế này.\\nĐặt ảnh đại diện qua khung ảnh đại diện ở Menu Chính.
+E03454	Ảnh Đại Diện - Churchill Xuất Trận
+E03455	Ảnh Đại Diện Churchill
+E03456	Có lẽ việc khoe lời tri ân các anh hùng khỉ giữa làn đạn này là nghĩa vụ yêu nước của bạn.\\nĐặt ảnh đại diện qua khung ảnh đại diện ở Menu Chính.
+E03457	Tuyệt Vời!
+E03458	Đúng Lúc
+E03459	Tại Sao?!
+E03460	Mọi Thứ Vẫn Ổn
+E03461	Ảnh Đại Diện - Adora Mặt Lạnh
+E03462	Ảnh Đại Diện Adora
+E03463	Adora rất nghiêm túc, và đeo ảnh đại diện này cũng vậy.

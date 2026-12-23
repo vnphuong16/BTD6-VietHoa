@@ -1,0 +1,8 @@
+﻿# pathId TMP_FontAsset = file font | cỡ chữ lấy mẫu
+# Luckiest Guy (tiêu đề)
+-1018869954751217036=%WINDIR%\Fonts\seguibl.ttf|35
+# Bloons TD (tiêu đề)
+-8655491429519840740=%WINDIR%\Fonts\seguibl.ttf|36
+# Source Sans Pro (chữ thường) x2
+853103197233420277=%WINDIR%\Fonts\seguisb.ttf|35
+5802095058454896196=%WINDIR%\Fonts\seguisb.ttf|35

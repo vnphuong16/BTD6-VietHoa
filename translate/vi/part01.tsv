@@ -1,0 +1,354 @@
+E00001	Nhấp
+E00002	Chạm
+E00003	Khỉ Phi Tiêu
+E00004	Khỉ Boomerang
+E00005	Pháo Bom
+E00006	Máy Bắn Đinh
+E00007	Khỉ Băng
+E00008	Khỉ Bắn Keo
+E00009	Khỉ Bắn Tỉa
+E00010	Tàu Ngầm Khỉ
+E00011	Khỉ Hải Tặc
+E00012	Khỉ Phi Công
+E00013	Khỉ Trực Thăng
+E00014	Khỉ Súng Cối
+E00015	Khỉ Phù Thủy
+E00016	Khỉ Súng Máy
+E00017	Siêu Khỉ
+E00018	Khỉ Ninja
+E00019	Khỉ Giả Kim
+E00020	Khỉ Druid
+E00021	Trang Trại Chuối
+E00022	Khỉ Kỹ Sư
+E00023	Xưởng Gai
+E00024	Học Viện Khỉ
+E00025	Làng Khỉ
+E00026	Khỉ Phi Tiêu
+E00027	Khỉ Boomerang
+E00028	Pháo Bom
+E00029	Máy Bắn Đinh
+E00030	Khỉ Băng
+E00031	Khỉ Bắn Keo
+E00032	Khỉ Bắn Tỉa
+E00033	Tàu Ngầm Khỉ
+E00034	Khỉ Hải Tặc
+E00035	Khỉ Phi Công
+E00036	Khỉ Trực Thăng
+E00037	Khỉ Súng Cối
+E00038	Khỉ Phù Thủy
+E00039	Khỉ Súng Máy
+E00040	Siêu Khỉ
+E00041	Khỉ Ninja
+E00042	Khỉ Giả Kim
+E00043	Khỉ Druid
+E00044	Trang Trại Chuối
+E00045	Khỉ Kỹ Sư
+E00046	Xưởng Gai
+E00047	Làng Khỉ
+E00048	Khỉ Thuần Thú
+E00049	Khỉ Thuần Thú
+E00050	Khỉ Người Cá
+E00051	Khỉ Người Cá
+E00052	Khỉ Cao Bồi
+E00053	Khỉ Cao Bồi
+E00054	Khỉ Hộ Không
+E00055	Khỉ Hộ Không
+E00056	Khỉ Phá Bóng
+E00057	Khỉ Phá Bóng
+E00058	Ném một phi tiêu vào Bloon ở gần. Tầm ngắn, xuyên ít nhưng rẻ.
+E00059	Ném boomerang bay theo đường cong. Tầm và độ xuyên tốt.
+E00060	Bắn một quả bom cực mạnh vào Bloon. Bắn chậm nhưng nổ lan ra cả vùng xung quanh.
+E00061	Bắn một loạt đinh nhọn tầm ngắn ra 8 hướng.
+E00062	Bắn nổ và đóng băng Bloon ở gần trong chốc lát. Bloon bị đóng băng miễn nhiễm sát thương sắc nhọn. Không đóng băng được Bloon Trắng, Ngựa Vằn và Chì. Đặt được trên cạn và dưới nước.
+E00063	Bắn cục keo dính làm Bloon chậm đi 50%.
+E00064	Dùng súng trường tầm xa bắn mọi Bloon nó nhìn thấy trên màn hình, bóc 2 lớp Bloon mỗi phát trúng.
+E00065	Bắn ngư-lôi-phi-tiêu tự dẫn vào Bloon ở gần. Phải đặt dưới nước.
+E00066	Bắn một phi tiêu hạng nặng từ cả hai mạn tàu. Phải đặt dưới nước.
+E00067	Bay trên trời, xả từng loạt phi tiêu xuyên mạnh.
+E00068	Bay lượn tới bất cứ đâu bạn chỉ. Bắn bằng hai súng phi tiêu hạng nặng.
+E00069	Bắn đạn cối phát nổ vào một vị trí cố định ở bất kỳ đâu trên màn hình.
+E00070	Phóng tia năng lượng ma thuật vào Bloon. Nâng cấp được thành nhiều phép thuật mạnh mẽ.
+E00071	Dùng súng máy bắn phi tiêu. Ngắm theo hướng bạn chỉ trên màn hình.
+E00072	Ném hàng trăm phi tiêu với tốc độ siêu thanh, tầm đánh cực rộng.
+E00073	Khỉ lén lút và nhanh nhẹn, ném phi tiêu shuriken sắc lẹm để bắn nổ Bloon. Nhắm được Bloon Ngụy Trang.
+E00074	Kết hợp sức mạnh của khoa học và phép thuật, tạt axit vào Bloon và pha chế nhiều loại thuốc với hiệu ứng khác nhau.
+E00075	Mỗi đòn đánh tung ra một chùm gai. Nâng cấp có thể triệu hồi sức mạnh của Rừng Rậm, Bão Tố hoặc Cơn Thịnh Nộ.
+E00076	Mỗi vòng trồng ra Chuối, đổi thành tiền để mua thêm đồ.
+E00077	Cầm súng bắn đinh trung thành để bắn nổ Bloon. Nâng cấp được để tự dựng tháp canh bắn đinh.
+E00078	Tự động rải đống Gai Đường lên đoạn đường gần đó. Tuyến phòng thủ cuối cùng tuyệt vời.
+E00079	Nơi giáo dục và huấn luyện Khỉ. Ban lợi ích lớn cho Khỉ Quân Sự, Phép Thuật và Anh Hùng. Tạo ra một ít XP Anh Hùng mỗi vòng.
+E00080	Trung tâm công nghiệp của Khỉ, có nhiều lợi ích hỗ trợ mọi Khỉ của bạn. Tăng 10% tầm bắn cho mọi khỉ trong bán kính.
+E00081	Tháp Canh
+E00082	Tháp Canh Nổ
+E00083	Tháp Canh Nghiền
+E00084	Tháp Canh Lạnh
+E00085	Tháp Canh Năng Lượng
+E00086	Tháp Canh Vô Địch
+E00087	Hóa Thân Mặt Trời
+E00088	Hóa Thân Mặt Trời
+E00089	Không Khỉ nào dám nói mình hiểu rõ Khỉ Cao Bồi, và chẳng tin đồn nào chuẩn xác bằng khẩu súng bên hông hắn. Bắn từng loạt 2 phát.
+E00090	Khỉ Cơ Bản
+E00091	Quincy
+E00092	Striker Jones
+E00093	Captain Churchill
+E00094	Gwendolin
+E00095	Benjamin
+E00096	Pat Fusty
+E00097	Ezili
+E00098	Obyn Greenfoot
+E00099	Trang Phục Cyber Quincy
+E00100	Trang Phục Nhà Khoa Học Gwendolin
+E00101	Trang Phục Sentai Churchill
+E00102	Trang Phục Biker Bones
+E00103	Trang Phục Thần Hộ Biển
+E00104	Trang Phục DJ Benjammin
+E00105	Trang Phục Smudge Catt
+E00106	Adora
+E00107	Trang Phục Người Tuyết Fusty
+E00108	Trang Phục Quincy Bầy Sói
+E00109	Trang Phục Adora Joan of Arc
+E00110	Trang Phục Harlegwen
+E00111	Admiral Brickell
+E00112	Trang Phục Octojones
+E00113	Etienne
+E00114	Trang Phục Hải Tặc Brickell
+E00115	Trang Phục Thần Hộ Núi
+E00116	Trang Phục Sauda Đỏ
+E00117	Trang Phục Tiên Thợ Máy
+E00118	She-Ra!
+E00119	Silas
+E00120	Skeletor!
+E00121	Cung Thủ
+E00122	Chỉ Huy Pháo Binh
+E00123	Xe Tăng
+E00124	Kẻ Mê Lửa
+E00125	Khỉ Lập Trình
+E00126	Khỉ Khổng Lồ
+E00127	Khỉ Voodoo
+E00128	Thần Hộ Rừng
+E00129	Đại Nữ Tư Tế
+E00130	Chỉ Huy Hải Quân
+E00131	Người Điều Khiển Drone
+E00132	Sauda Đỏ
+E00133	Nếu ốc vít là rêu và cành cây, nếu nhiên liệu và bóng bán dẫn là bụi tiên và nấm. Nếu Rosalia là tiên, cô ấy sẽ là bà tiên mê sửa máy nhất vùng!
+E00134	She-Ra
+E00135	Thợ Tạc Băng
+E00136	Skeletor
+E00137	Kiêu hãnh, mạnh mẽ và thông minh, Quincy dùng cây cung của mình để làm nên những kỳ tích đáng kinh ngạc.
+E00138	Striker Jones là một Chỉ Huy cứng cựa, dùng hiểu biết về tác chiến tầm xa để tăng mạnh uy lực chất nổ.
+E00139	Ngồi trong chiếc xe tăng bọc thép, Đại Úy là một cỗ máy sức mạnh không khoan nhượng trên chiến trường.
+E00140	Gwendolin tin rằng chưa có rắc rối Bloon nào mà lửa không giải quyết được. Thật nhiều lửa.
+E00141	Với kỹ năng hack thượng thừa, Benjamin có thể tạo thêm tiền cho đại cuộc.
+E00142	Pat là một Khỉ to lớn với sức mạnh khủng khiếp. Thân hình và sức lực độc nhất vô nhị là tài sản quý trong cuộc chiến với Bloon.
+E00143	Ezili là bậc thầy hắc thuật và kẻ thao túng Bloon. Hãy dè chừng.
+E00144	Điều khiển sức mạnh thiên nhiên, Obyn có thể bắn xuyên chướng ngại vật bằng đòn sói linh hồn.
+E00145	Khi Quincy bị một con DDT hiểm độc làm bị thương, ai cũng lo điều tồi tệ nhất. Nhưng Tiến sĩ Khỉ biết họ có công nghệ, và họ có thể tái tạo anh. Anh là Quincy, tiến hóa từ Quincy.
+E00146	Nếu tính toán của tôi chính xác, khi bé cưng này đạt 1121 độ C, ta sẽ thấy cao su cháy khét lẹt!
+E00147	Nguyện sức mạnh của bom laser thiên hà lượng tử magna siêu tốc ánh sáng siêu cấp mega bảo vệ bạn!
+E00148	Thần Mặt Trời cũng không giận dữ bằng Biker Bones khi được thả xích!
+E00149	Chúng ta đến từ Đại Dương, và sẽ trở về với Đại Dương.
+E00150	Bữa tiệc này sẽ NỔ tung!
+E00151	Ánh mắt thôi miên của Smudge Catt mời gọi bạn xuyên thủng lũ Bloon nanh vuốt. Cô nàng đang khát báo thù, và thèm thêm đồ ăn cho mèo nữa.
+E00152	Lòng sùng đạo thôi thúc Adora trừng phạt Bloon bằng cơn thịnh nộ dữ dội.
+E00153	Một linh hồn vui vẻ thích bắn nổ.
+E00154	Từ thuở hoang sơ xa xưa, khi mọi thợ săn đều mạnh và cả bầy còn mạnh hơn, anh là Quincy, tổ tiên của Quincy.
+E00155	Mọi trận chiến đều thắng hay thua trước tiên trong tâm trí.
+E00156	Ai cũng bảo tôi khá là phiền phức!
+E00157	Chỉ huy mọi Khỉ dưới nước đến chiến thắng quyết định. Phải đặt dưới nước.
+E00158	Ta chính là Biển Cả!
+E00159	Anh hùng công nghệ cao này có thể truy đuổi Bloon ở bất cứ đâu bằng drone điều khiển từ xa.
+E00160	Nữ Hoàng Bảy Biển lại ra khơi!
+E00161	Các linh hồn của Núi thức tỉnh.
+E00162	Sauda độc quyền phiên bản đỏ rực, chúc mừng bạn rơi trúng món đồ chơi vàng!
+E00163	Tiên Thợ Máy
+E00164	Vì Danh Dự của Grayskull! Adora là SHE-RA Công Chúa Quyền Năng <sup>TM</sup>
+E00165	Silas rèn được tính điềm tĩnh khi sống sót một mình trong điều kiện khắc nghiệt. Điều khiển sức mạnh băng giá và tăng uy lực các đòn tấn công băng. Đặt được trên cạn hoặc dưới nước.
+E00166	Cuối cùng, sức mạnh thống trị cả Eternia! Lũ Khỉ này tuyệt thật.
+E00167	Mũi tên của Quincy nảy sang tối đa 3 mục tiêu khác nhau.
+E00168	Đòn đánh thường nảy sang tối đa 4 mục tiêu.
+E00169	Bắn Nhanh: Tăng gấp ba tốc độ đánh trong thời gian ngắn.
+E00170	Quincy có tầm xa hơn và có thể tập trung bắn xa hơn, chính xác hơn nhưng chậm hơn.
+E00171	Dùng đôi mắt tinh tường để bắn Bloon Ngụy Trang.
+E00172	Bắn 2 mũi tên mỗi lần.
+E00173	Cứ mỗi phát thứ 3 sẽ bắn mũi tên nổ.
+E00174	Mũi tên gây sát thương gấp ba lên Bloon lớp MOAB.
+E00175	Đòn đánh thường nảy sang tối đa 6 mục tiêu.
+E00176	Mưa Tên: Phủ một vùng rộng bằng cơn mưa tên chết chóc.
+E00177	Tăng tốc độ đánh.
+E00178	Mỗi mũi tên có thêm sức bắn nổ.
+E00179	Tăng nhẹ tầm bắn và Bắn Nhanh kéo dài hơn.
+E00180	Mũi tên gây sát thương gấp bốn lên Bloon lớp MOAB.
+E00181	Bắn Nhanh tăng lên x4 tốc độ đánh và giảm thời gian hồi chiêu.
+E00182	Tăng thêm tốc độ đánh.
+E00183	Mũi tên tồn tại lâu hơn 25%. Cứ mỗi phát thứ 2 sẽ bắn mũi tên nổ.
+E00184	Quincy đánh nhanh hơn và Mưa Tên được cường hóa mạnh.
+E00185	Bắn 3 mũi tên mỗi lần, và mỗi mũi tên có thêm nhiều sức bắn nổ hơn nữa.
+E00186	Quincy đánh nhanh hơn nữa. Mưa Tên gây thêm sát thương mỗi mũi và bắn ra nhiều mũi tên hơn nữa.
+E00187	Striker Jones bắn bazooka cực mạnh làm nổ tung Bloon và đẩy lùi chúng khi trúng.
+E00188	Tăng bán kính vụ nổ.
+E00189	Đạn Chấn Động: Bắn đạn dẫn đường theo ưu tiên mục tiêu, làm choáng Bloon trúng đạn.
+E00190	Mọi Pháo Bom và Khỉ Súng Cối trên màn hình bắn nhanh hơn 10%.
+E00191	Khiến mọi Bloon Đen giảm kháng sát thương nổ từ mọi Khỉ.
+E00192	Bán kính nổ và số Bloon nổ của đòn thường của Jones tăng mạnh.
+E00193	Bóc 4 lớp mỗi phát và bán kính nổ của Khỉ Súng Cối tăng 10%. Tập Trung Mục Tiêu: Trong 15 giây Khỉ Súng Cối nhắm vào điểm chạm/con trỏ với độ chính xác cao hơn.
+E00194	Tháp gần anh hùng được +5% tầm bắn và +25% xuyên.
+E00195	Tăng tốc độ đánh và tăng xuyên, sát thương, thời gian choáng của Đạn Chấn Động.
+E00196	Chỉ Huy Pháo Binh: Làm mới thời gian hồi chiêu của mọi Pháo Bom và Khỉ Súng Cối.
+E00197	Tăng tốc độ đánh.
+E00198	Tăng nhẹ tầm đánh và bóc thêm 2 lớp mỗi phát.
+E00199	Tăng tốc độ đánh.
+E00200	Đạn Chấn Động ảnh hưởng vùng rộng hơn và lâu hơn.
+E00201	Thời gian hồi Đạn Chấn Động giảm còn 11 giây.
+E00202	Tăng tốc độ đánh.
+E00203	Tăng tầm bắn và bóc 8 lớp mỗi phát.
+E00204	Mọi Pháo Bom và Khỉ Súng Cối đánh nhanh thêm 10%.
+E00205	Tăng tốc độ đánh và khiến mọi Bloon Đen không còn kháng sát thương nổ.
+E00206	Chỉ Huy Pháo Binh còn tăng gấp đôi sát thương và số lớp bóc mỗi phát cho mọi Pháo Bom và Khỉ Súng Cối trong 10 giây.
+E00207	Bom xuyên bắn từ xe tăng có thể nổ tối đa 3 lần.
+E00208	Tăng sức bắn nổ mỗi phát.
+E00209	Đạn Xuyên Giáp: Đạn bắn nổ được Bloon Đen và gây thêm sát thương lên Bloon Gốm. Thời gian tăng theo cấp của Churchill.
+E00210	Tăng tầm đánh.
+E00211	Gắn thêm súng máy bắn nhanh cho xe tăng.
+E00212	Ống nhòm giúp Churchill bắn nổ Bloon Ngụy Trang.
+E00213	Vũ khí gây thêm sát thương và đạn nổ được nhiều lần hơn.
+E00214	Tăng tốc độ đánh.
+E00215	Đạn có thể nổ 5 lần.
+E00216	Pháo Kích MOAB: Bắn một loạt đạn vào tối đa 10 Bloon lớp MOAB trên màn hình, mỗi lần gây sát thương cực lớn.
+E00217	Tăng sức bắn nổ mỗi viên đạn.
+E00218	Vũ khí tăng thêm sát thương và đạn có thể nổ 6 lần.
+E00219	Đạn Xuyên Giáp bóc 3 lớp Bloon và gây thêm sát thương lên Gốm trở lên. Tăng sát thương Pháo Kích MOAB.
+E00220	Pháo Chính bóc thêm 3 lớp và Súng Máy bóc thêm 1 lớp mỗi phát.
+E00221	Mọi đòn đánh gây thêm sát thương lên Bloon Ngụy Trang, Chì, Gia Cố và đang bị choáng.
+E00222	Đạn Xuyên Giáp gây sát thương còn lớn hơn. Tăng sát thương Pháo Kích MOAB.
+E00223	Tăng tốc độ đánh.
+E00224	Mọi viên đạn bóc thêm 3 lớp Bloon và Súng Máy bóc thêm 1 lớp.
+E00225	Đạn có thể nổ 7 lần.
+E00226	Đạn Pháo Kích MOAB, Pháo Chính và Súng Máy tăng cực mạnh sát thương mỗi đòn.
+E00227	Thiêu Bloon bằng súng phun lửa.
+E00228	Tăng nhẹ sức bắn nổ mỗi phát.
+E00229	Bom Xăng: Ném bình chất lỏng dễ cháy, thiêu Bloon đi qua đám lửa.
+E00230	Hâm Nóng - Cứ 40 đòn đánh, Gwendolin tạo một làn sóng lửa cực mạnh bắn nổ Bloon và thêm lửa vào đòn đánh của Khỉ gần đó.
+E00231	Tăng sức bắn nổ. Tăng 10% tốc độ đánh và bán kính cho Vòng Lửa, Pháo Sáng Tín Hiệu và Hơi Thở Rồng.
+E00232	Đòn đánh gây hiệu ứng thiêu đốt lên Bloon mục tiêu.
+E00233	Hâm Nóng tăng bán kính, Bom Xăng hiệu quả hơn.
+E00234	Bắn 2 luồng lửa mỗi phát.
+E00235	Đòn trúng đầu tiên của mỗi luồng bóc thêm 1 lớp. Tăng sát thương và thời gian thiêu đốt theo mỗi cấp.
+E00236	Bão Lửa: Đốt cháy toàn màn hình, thiêu mọi Bloon và ban hiệu ứng Hâm Nóng cho mọi Khỉ.
+E00237	Tăng tầm đánh, Bom Xăng hiệu quả hơn.
+E00238	Tăng tốc độ đánh và tăng sát thương của Hâm Nóng.
+E00239	Tăng mạnh sức bắn nổ, đạn bay nhanh hơn và tồn tại lâu hơn.
+E00240	Bom Xăng gây thêm sát thương và đốt cháy Bloon lớp MOAB.
+E00241	Tăng tốc độ đánh và tăng sát thương của Hâm Nóng.
+E00242	Bão Lửa kéo dài hơn và gây thêm sát thương. Bloon Tím không còn miễn nhiễm đòn đánh của Gwendolin.
+E00243	Hâm Nóng giúp Khỉ được tăng sức bóc thêm 1 lớp và gây +2 sát thương lên Bloon Chì.
+E00244	Tăng tốc độ đánh và tăng sát thương của Hâm Nóng. Tăng 20% tốc độ đánh và bán kính cho Vòng Lửa, Pháo Sáng Tín Hiệu và Hơi Thở Rồng.
+E00245	Bắn 3 luồng lửa mỗi phát.
+E00246	Bão Lửa tăng cực mạnh sát thương.
+E00247	Hack được $90 mỗi vòng.
+E00248	Tạo $140 mỗi vòng thay vì $90.
+E00249	Hack Sinh Học: 4 Khỉ gần nhất bóc thêm một lớp mỗi đòn trong 6 giây. Khỉ bị ảnh hưởng không thể đánh trong 2 giây sau khi hiệu ứng kết thúc.
+E00250	An Ninh Mạng - Hồi 5 mạng cuối mỗi vòng.
+E00251	Hack Ngân Hàng - mọi ngân hàng tăng +5% thu nhập.
+E00252	Ăn Chặn - kiếm +$1 cho mỗi Bloon mới xuất hiện.
+E00253	Trojan Bloon - Cứ vài giây lại gửi virus Trojan vào một Bloon ngẫu nhiên. Bloon bị nhiễm không sinh Bloon con khi bị phá và cho thêm 1 tiền mỗi lớp.
+E00254	Thu nhập tăng lên $250 mỗi vòng.
+E00255	Hack Ngân Hàng tăng lên 12%.
+E00256	Rút Ruột Quỹ: Hạ 1 bậc hầu hết Bloon mới xuất hiện. Tiền mỗi lần nổ từ Bloon bị ảnh hưởng tăng gấp đôi. Kéo dài 10 giây.
+E00257	Thu nhập tăng lên $1000 mỗi vòng.
+E00258	Ăn Chặn tăng lên $2 mỗi Bloon.
+E00259	Hack Sinh Học tăng sát thương cộng thêm và ảnh hưởng 6 Khỉ trong 8 giây.
+E00260	An Ninh Mạng hồi 10 mạng mỗi vòng và có thể vượt mạng khởi đầu tối đa 100.
+E00261	Thu nhập tăng lên $2500 mỗi vòng.
+E00262	Trojan Bloon được gửi thường xuyên hơn và kiếm nhiều tiền hơn.
+E00263	Thu nhập tăng lên $5000 mỗi vòng.
+E00264	Trojan Bloon có thể nhiễm vào BFB và DDT.
+E00265	Hack Sinh Học kéo dài 9 giây và Khỉ bị ảnh hưởng bóc thêm 3 lớp thay vì 2.
+E00266	Rút Ruột Quỹ kéo dài 20 giây và tiền mỗi lần nổ từ Bloon bị ảnh hưởng gấp ba bình thường.
+E00267	Pat đập Bloon xuống đất.
+E00268	Tăng bán kính đòn đập.
+E00269	Tiếng Gầm Cổ Vũ: Mọi Khỉ gần đó bóc thêm +1 lớp trong thời gian ngắn.
+E00270	Tăng tốc độ đánh.
+E00271	Thỉnh thoảng tung cú tát cực mạnh đẩy Bloon ra xa lối thoát.
+E00272	Bloon bị Pat đánh trúng bị choáng trong chốc lát.
+E00273	Pat tăng xuyên và gây thêm sát thương.
+E00274	Tăng tốc độ đánh.
+E00275	Tăng tầm đánh, Tiếng Gầm Cổ Vũ tăng thêm sát thương cho Khỉ được cổ vũ.
+E00276	Ôm Siết: Tóm một MOAB, BFB, DDT (nếu thấy được) hoặc ZOMG và bóp nát nó trong 5 giây.
+E00277	Đòn đánh bóc thêm lớp.
+E00278	Tăng tốc độ đánh.
+E00279	Đòn đánh làm choáng Bloon lâu hơn và có thể làm choáng Bloon lớp MOAB trong tích tắc.
+E00280	Tiếng Gầm Cổ Vũ kéo dài hơn và tăng sát thương cho khỉ được cổ vũ.
+E00281	Đòn Đập và Tát trúng được nhiều Bloon hơn.
+E00282	Pat gây sát thương lớn hơn nhiều lên Bloon Gốm.
+E00283	Tăng tốc độ đánh.
+E00284	Tăng xuyên.
+E00285	Đòn đánh bóc thêm lớp.
+E00286	Ôm Siết có thể ôm cùng lúc nhiều Bloon lớn, mạnh đến nỗi Bloon xung quanh cũng bị choáng!
+E00287	Phái linh hồn sói tấn công Bloon.
+E00288	Cơn Giận Thiên Nhiên - mọi Khỉ Druid và Khỉ Hộ Không trong tầm được +1 xuyên.
+E00289	Bụi Gai: Tạo bụi gai trên đường có thể bắn nổ 50 Bloon. Tồn tại nhiều vòng nếu không bị phá.
+E00290	Cứ 18 giây tạo một cột vật tổ làm chậm 30% mọi Bloon gần nó. Kém hiệu quả với Bloon lớp MOAB.
+E00291	Tăng tốc độ đánh. Khỉ Druid Rừng Rậm và Khỉ Hộ Không Dệt Gió tăng tầm bắn. Tăng thêm tiền tạo ra cho Khỉ Druid.
+E00292	Tăng sức bắn nổ và đạn bay nhanh hơn.
+E00293	Bụi Gai có thể bắn nổ 100 Bloon.
+E00294	Vật tổ Hộ Vệ Thiên Nhiên làm chậm Bloon 40%. Mọi Khỉ Druid và Khỉ Hộ Không trong tầm phát hiện được Ngụy Trang.
+E00295	Obyn gây thêm sát thương. Khỉ Druid Bão Tố tạo bão to hơn và thường xuyên hơn, Khỉ Hộ Không Dẫn Điện tăng bán kính nổ.
+E00296	Tường Cây: Triệu hồi bức tường cây chắn ngang đường, tiêu diệt mọi Bloon đi vào. Khi đầy, cây vỡ ra thành tiền.
+E00297	Thiên Nhiên Minh Mẫn - mọi Khỉ Phép Thuật trong tầm được +5 tầm bắn và +2 xuyên. Khỉ Druid và Khỉ Hộ Không được thêm +1 xuyên.
+E00298	Tăng tốc độ đánh và giảm 5% thời gian hồi chiêu của Khỉ Phép Thuật.
+E00299	Tăng thêm sức bắn nổ và tốc độ đạn.
+E00300	Đòn đánh bóc thêm lớp.
+E00301	Hộ Vệ Thiên Nhiên làm chậm Bloon 60% và giảm thời gian hồi.
+E00302	Mỗi Bụi Gai bắn nổ 500 Bloon và gây sát thương lên mọi loại Bloon.
+E00303	Tăng tốc độ đánh.
+E00304	Cường Hóa Thịnh Nộ - mọi Khỉ Druid Thịnh Nộ bắt đầu mỗi vòng với 200 lần bắn nổ. Khỉ Hộ Không Xích Băng phá vỡ được cả Bloon đóng băng mạnh hơn.
+E00305	Đòn đánh bóc thêm lớp.
+E00306	Tường Cây chứa được nhiều Bloon hơn hẳn và hồi chiêu nhanh hơn.
+E00307	Ezili nguyền rủa Bloon bằng sức mạnh voodoo hắc ám.
+E00308	Tăng tầm đánh.
+E00309	Ngưng Tim: cho phép bắn nổ Bloon Tím và ngăn mọi Bloon tái sinh trong 10 giây.
+E00310	Đòn chính của Ezili giờ nguyền rủa nhiều Bloon.
+E00311	Tăng tốc độ đánh.
+E00312	Đòn đánh của Ezili gây sát thương lớn hơn nhiều lên Bloon lớp MOAB.
+E00313	Vật Tổ Hiến Tế: Vật tổ ban khả năng phát hiện Ngụy Trang, thêm xuyên, tầm, tốc độ đánh và tốc độ đạn cho Khỉ gần đó, nhất là Khỉ Phù Thủy. Tốn 10 mạng.
+E00314	Sát thương theo thời gian kéo dài hơn và gây sát thương nhanh hơn.
+E00315	Đòn đánh của Ezili lột bỏ thuộc tính Ngụy Trang, Tái Sinh và Gia Cố của Bloon không thuộc lớp MOAB.
+E00316	Bùa Chú MOAB: nguyền rủa một Bloon lớp MOAB, nó nhận sát thương mỗi giây cho tới khi bị tiêu diệt.
+E00317	Tăng tầm đánh. Vật Tổ Hiến Tế tăng 50% xuyên của Bloon hồi sinh.
+E00318	Ngưng Tim giảm thời gian hồi và kéo dài hơn. Gây thêm sát thương lên MOAB.
+E00319	Đòn thường có bán kính văng rộng hơn và tăng xuyên.
+E00320	Ngưng Tim kéo dài lâu hơn nhiều.
+E00321	Sát thương theo thời gian kéo dài hơn và gây sát thương nhanh hơn.
+E00322	Vật Tổ Hiến Tế kéo dài hơn và chỉ tốn 1 mạng. Đòn chính lột Ngụy Trang của DDT.
+E00323	Đòn thường có bán kính văng rộng hơn và tăng xuyên.
+E00324	Tăng tốc độ đánh.
+E00325	Lời nguyền voodoo hắc ám bóc thêm lớp mỗi nhịp sát thương.
+E00326	Bùa Chú MOAB tác dụng nhanh hơn và có thể tiêu diệt BAD.
+E00327	Tia Thần Thánh tự tìm và tiêu diệt.
+E00328	Tăng tầm đánh.
+E00329	Cánh Tay Dài Ánh Sáng: Tăng mạnh tầm và sức đánh trong thời gian ngắn & gây sát thương lên mọi loại Bloon.
+E00330	Bắn đôi Tia Thần Thánh.
+E00331	Tia Thần Thánh xuyên qua nhiều Bloon hơn.
+E00332	Bắn 3 Tia Thần Thánh mỗi lần.
+E00333	Hiến Tế Máu: Hiến tế một Tháp được chọn để ban cho Adora lượng lớn XP và tăng tầm, tốc độ bắn trong thời gian ngắn.
+E00334	Bắn 4 Tia Thần Thánh mỗi lần.
+E00335	Tăng tầm đánh và tăng sát thương lên Bloon Gia Cố.
+E00336	Quả Cầu Ánh Sáng: Gọi ra quả cầu năng lượng cực mạnh để tiêu diệt Bloon.
+E00337	Adora tăng tốc độ đánh.
+E00338	Bắn 5 Tia Thần Thánh mỗi lần.
+E00339	Tia Thần Thánh xuyên qua còn nhiều Bloon hơn. Tăng sát thương lên Bloon Gia Cố.
+E00340	Bắn 6 Tia Thần Thánh mỗi lần.
+E00341	Tia Thần Thánh đốt thêm một lớp Bloon, Quả Cầu Ánh Sáng gây thêm sát thương.
+E00342	Cánh Tay Dài Ánh Sáng càng chết chóc hơn.
+E00343	Adora tăng tốc độ đánh hơn nữa.
+E00344	Bắn 8 Tia Thần Thánh mỗi lần.
+E00345	Tăng tầm đánh. Tăng sát thương lên Bloon Gia Cố.
+E00346	Quả Cầu Ánh Sáng được cường hóa mạnh, đồng thời tăng tốc độ bắn, tầm bắn và thời gian hiệu ứng từ Hiến Tế.
+E00347	Thả thủy lôi cực mạnh tự tìm và tiêu diệt Bloon.
+E00348	Tăng tốc độ đánh.
+E00349	Chiến Thuật Hải Quân: tăng mạnh tốc độ đánh của Brickell cùng Tàu Ngầm Khỉ và Khỉ Hải Tặc gần đó trong thời gian ngắn.
+E00350	Tháp dưới nước trong bán kính được thêm xuyên.
+E00351	Chiến Thuật Hải Quân tăng sức bắn nổ và giúp Khỉ được tăng đánh trúng mọi loại Bloon trừ Ngụy Trang.
+E00352	Tăng sát thương của Thủy Lôi và Súng Lục.
+E00353	Chuỗi Nổ: Thủy lôi phát nổ nhanh hơn trong thời gian ngắn. Brickell tăng tầm đánh và phát hiện Bloon Ngụy Trang.
+E00354	Chiến Thuật Hải Quân áp dụng được cho mọi tháp dưới nước và giúp Khỉ được tăng đánh trúng Bloon Ngụy Trang.

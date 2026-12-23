@@ -1,0 +1,271 @@
+E09002	Thời gian hồi kỹ năng quay vòng để nhận thêm {0} lượt. Thời gian hồi kỹ năng chậm hơn {1}% cho mọi Khỉ trừ Psi
+E09003	Kỹ Thuật Giả Kim {0}
+E09004	Khỉ Kỹ Sư Cấp 3 trở lên bị giảm {0}% xuyên, và biến Bloon thành Vàng. Thêm một Khỉ Kỹ Sư {1} vào Đội Hình
+E09005	Thăng Cấp Chiến Trường {0}
+E09006	Anh Hùng không nhận XP mỗi vòng, nhưng nhận {0} XP cho mỗi Bloon bắn nổ
+E09007	Súng Gatling Bi {0}
+E09008	Khỉ bắn kém chính xác hơn với độ tản đạn tăng, nhưng tấn công nhanh hơn {0}%
+E09009	Đèn Hiệu Lớn Nhất Huyền Thoại
+E09010	Làng Khỉ có bán kính ảnh hưởng gấp 2,5 lần và các tháp hỗ trợ khác thêm 20% tầm. Thêm một Làng Khỉ 0-1-0 vào Đội Hình
+E09011	Đạn Nảy Bật Thường
+E09012	Mọi đạn sẽ nảy khỏi vật cản và bay xa hơn 10%
+E09013	Đạn Nảy Bật Hiếm
+E09014	Mọi đạn sẽ nảy khỏi vật cản và bay xa hơn 18%
+E09015	Đạn Nảy Bật Huyền Thoại
+E09016	Mọi đạn sẽ nảy khỏi vật cản và mép bản đồ, và bay xa hơn 30%
+E09017	Mèo Kêu Meo {0}
+E09018	Mạng tối đa đặt về 9, nhưng mọi Bloon lọt qua chỉ tính 1 mạng bất kể RBE. Hồi {0} mạng cuối mỗi vòng. Tắt tạo Khiên Năng Lượng. Thêm một Pháo Bom {1} vào Đội Hình
+E09019	Kẻ Đập Gốm {0}
+E09020	Khỉ Cơ Bản gây thêm {0} sát thương lên Bloon Gốm
+E09021	Thép Lạnh {0}
+E09022	Khỉ Quân Sự cấp 3 trở lên có {0}% cơ hội đóng băng Bloon trúng đòn
+E09023	Phép Thuật Rối Trí {0}
+E09024	Anh Hùng và Khỉ Phép Thuật gây sát thương x{0} lên Bloon bị thôi miên và bị choáng
+E09025	Phi Tiêu Ngư Lôi Ăn Mòn Thường
+E09026	Tàu Ngầm Khỉ Cấp 3 trở lên dính Bloon bằng axit Máy Hòa Tan Bloon trong thời gian ngắn. Thêm một Tàu Ngầm Khỉ 0-1-1 vào Đội Hình
+E09027	Phi Tiêu Ngư Lôi Ăn Mòn Hiếm
+E09028	Tàu Ngầm Khỉ Cấp 3 trở lên dính Bloon bằng axit Máy Hóa Lỏng Bloon trong thời gian ngắn. Thêm một Tàu Ngầm Khỉ 0-2-1 vào Đội Hình
+E09029	Phi Tiêu Ngư Lôi Ăn Mòn Huyền Thoại
+E09030	Tàu Ngầm Khỉ Cấp 3 trở lên dính Bloon bằng axit Máy Phân Giải Bloon trong thời gian ngắn. Thêm một Tàu Ngầm Khỉ 0-2-0 vào Đội Hình
+E09031	Thành Công Chí Mạng {0}
+E09032	Khỉ Cơ Bản tấn công chậm hơn {0}%, nhưng có 1 trên 10 cơ hội Chí Mạng gây {1}% sát thương
+E09033	Va Chạm Pha Lê {0}
+E09034	Anh Hùng và Khỉ Hỗ Trợ gây sát thương x{0} lên Bloon đóng băng
+E09035	Băng Bỏng Choáng Váng {0}
+E09036	Khỉ Băng làm choáng Bloon không thuộc MOAB và thiêu {0} sát thương mỗi giây trong 5 giây. Thêm một Khỉ Băng {1} vào Đội Hình
+E09037	Đội Hình Trong Mơ {0}
+E09038	Tàu Ngầm Khỉ, Khỉ Ninja, Khỉ Druid, Khỉ Phù Thủy và Khỉ Thuần Thú tăng 11% tốc độ đánh và tốc độ hồi kỹ năng, thêm {0}% tầm, và thời gian chờ đặt giảm {1} vòng
+E09039	Phản Đòn Phù Phép Thường
+E09040	Khỉ Phép Thuật đẩy lùi Bloon khi trúng đòn
+E09041	Phản Đòn Phù Phép Hiếm
+E09042	Khỉ Phép Thuật đẩy lùi Bloon mạnh hơn khi trúng đòn
+E09043	Phản Đòn Phù Phép Huyền Thoại
+E09044	Khỉ Phép Thuật đẩy lùi Bloon và lớp MOAB nhỏ khi trúng đòn
+E09045	Pháp Sư Nguyên Tố Bí Truyền {0}
+E09046	Khỉ Phù Thủy có {0}% cơ hội đóng băng hoặc thổi lùi, và đốt cháy Bloon gây {1} sát thương/giây trong 4,5 giây. Thêm một Khỉ Phù Thủy {2} vào Đội Hình
+E09047	Tinh Hoa Blastapopoulos
+E09048	Khỉ Cấp 4 và Anh Hùng cấp 15 thiêu đốt Bloon, và Bloon bị ảnh hưởng chịu thêm +4 sát thương từ mọi nguồn
+E09049	Tinh Hoa Vortex
+E09050	Khỉ Cấp 4 và Anh Hùng cấp 15 đánh bật Bloon lớp MOAB khi trúng đòn, và 10% cơ hội thổi lùi Bloon thường
+E09051	Tinh Hoa Bloonarius
+E09052	Mọi Khỉ cấp 3 trở xuống gây sát thương x1,5 lên Bloon và Bloon lớp MOAB và thêm 100% xuyên. Khỉ cấp 4 trở lên tấn công chậm hơn 16%
+E09053	Tinh Hoa Dreadbloon
+E09054	Khỉ Cấp 4 và Anh Hùng cấp 15 được tính là mọi nhóm, và gây sát thương x1,5 lên Bloon Gia Cố và Gốm
+E09055	Tinh Hoa Lych
+E09056	Khỉ Cấp 4 và Anh Hùng cấp 15 có cơ hội tạo Bloon Thây Ma khi đạn hết hạn. Khi mạng về không, ZOMG và BFB Thây Ma được triệu hồi và bạn được hồi sinh với mạng hồi đầy. Hiệu ứng có ba lượt và Bảo Vật này sẽ bị trục xuất khi dùng lượt cuối.
+E09057	Tinh Hoa Phayze
+E09058	Khỉ Cấp 4 và Anh Hùng cấp 15 nhìn thấy Ngụy Trang, và gây gấp ba sát thương lên Bloon Ngụy Trang.
+E09059	Boomerang Đấm Nóng Rực {0}
+E09060	Boomerang Nóng Đỏ đánh bật Bloon và có 20% cơ hội đốt cháy chúng gây {0} sát thương mỗi 1,5 giây trong 4,5 giây. Thêm một Khỉ Boomerang {1} vào Đội Hình
+E09061	Theo Tôi {0}
+E09062	Khỉ Phi Tiêu, Khỉ Boomerang, Pháo Bom, Máy Bắn Đinh, Siêu Khỉ, Khỉ Druid và Khỉ Người Cá đi theo con trỏ như Khỉ Súng Máy với tốc độ xoay {0}, và bắn liên tục khi còn Bloon trên màn hình. Tốc độ đánh giảm {1}%
+E09063	Đầu Nhọn Phủ Sương {0}
+E09064	Khỉ Phi Tiêu tăng {0}% xuyên và tầm, và đạn gây Băng Vĩnh Cửu, làm chậm Bloon 50%. Thêm một Khỉ Phi Tiêu {1} vào Đội Hình
+E09065	Bắn Toàn Mạn {0}
+E09066	Khỉ Hải Tặc tích được tới 3 lượt kỹ năng, và tăng {0}% xuyên và tốc độ hồi kỹ năng. Thêm một Khỉ Hải Tặc {1} vào Đội Hình
+E09067	Nhận Thức Nhạy Bén {0}
+E09068	Khỉ Cơ Bản tăng {0}% tầm đánh. Tốc độ đạn giảm {1}%
+E09069	Keo Tác Động Mạnh {0}
+E09070	Đạn Khỉ Bắn Keo bay nhanh gấp đôi và gây {0} sát thương khi va chạm. Sát thương va chạm tăng tới x10 theo số Bloon trên màn hình. Thêm một Khỉ Bắn Keo {1} vào Đội Hình
+E09071	Giả Kim Tự Pha {0}
+E09072	Khỉ Giả Kim tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và có 1 trên 20 cơ hội Chí Mạng gây sát thương x50. Thêm một Khỉ Giả Kim {1} vào Đội Hình
+E09073	Đạn Tự Tìm Mục Tiêu Huyền Thoại
+E09074	Cho đạn tự tìm mục tiêu với Khỉ Phi Tiêu, Pháo Bom, Máy Bắn Đinh, Siêu Khỉ, Khỉ Druid, Khỉ Kỹ Sư và Khỉ Súng Máy, cùng mọi Anh Hùng
+E09075	Đòn Vồ Hiểm Ác {0}
+E09076	Pháo Bom và Striker Jones gây sát thương x{0} lên Bloon lớp MOAB. Tốc độ đánh, tốc độ hồi kỹ năng và tốc độ đạn của Pháo Bom giảm một nửa. Thêm một Pháo Bom {1} vào Đội Hình
+E09077	Một Phát {0}
+E09078	Khỉ Bắn Tỉa tấn công chậm gấp 2, nhưng có 1 trên {0} cơ hội Chí Mạng gây sát thương x{1}. Thêm một Khỉ Bắn Tỉa {2} vào Đội Hình
+E09079	Hiệp Lực Áp Đảo {0}
+E09080	Khỉ Phép Thuật tấn công nhanh hơn {0}%. Nâng cấp cho các Khỉ khác đắt hơn {1}%
+E09081	Bay Qua Ghim Kim {0}
+E09082	Khỉ Phi Công ghim Bloon 1 giây khi bắn nổ, và thêm {0}% xuyên. Thêm một Khỉ Phi Công {1} vào Đội Hình
+E09083	Nổ Lửa {0}
+E09084	Khi Bloon đang cháy bị bắn nổ, nó phát nổ. Trúng tới {0} Bloon gần đó
+E09085	Vòng Quay Đạn Huyền Thoại
+E09086	Ngẫu nhiên đổi mọi Khỉ trên màn hình bắn loại đạn của bất kỳ Khỉ nào khác trên màn hình
+E09087	Sát Thương Thuần Túy {0}
+E09088	Tốc độ đánh và tốc độ hồi kỹ năng của Khỉ Phép Thuật chậm gấp 2, nhưng tăng 100% xuyên và tăng {0}% sát thương lên Bloon Gốm và lớp MOAB
+E09089	Bỏ Qua Vòng {0}
+E09090	Cứ cách một vòng sẽ bị bỏ qua và tiền cuối vòng tăng {0}%. *Không áp dụng trong trận Đua hoặc Trùm Nhỏ
+E09091	Đạn Cao Su Hiếm
+E09092	Khỉ Bắn Tỉa Cấp 4 trở lên chỉ gây 1 sát thương mỗi phát, nhưng làm bất động Bloon lớp MOAB một chút mỗi lần trúng. Thêm một Khỉ Bắn Tỉa 0-0-0 vào Đội Hình
+E09093	Chậm Mà Mạnh {0}
+E09094	Mọi tốc độ đạn giảm {0}%, nhưng sát thương tăng {1}%
+E09095	Phi Tiêu Nổ {0}
+E09096	Đạn của Khỉ dùng phi tiêu có {0}% cơ hội phát nổ khi hết hạn, gây {1} sát thương lên Bloon gần đó
+E09097	Phi Đội Cùng Nhau Mạnh {0}
+E09098	Khỉ Quân Sự tấn công nhanh hơn {0}%. Nâng cấp cho các Khỉ khác đắt hơn {1}%
+E09099	Tình Huống Dính Chặt {0}
+E09100	Anh Hùng và Khỉ Cơ Bản gây sát thương x{0} lên Bloon bị dính keo
+E09101	Nhanh Gọn Lẹ {0}
+E09102	Khỉ Ninja cấp 3 trở lên tăng {0}% tốc độ đạn, tăng {1}% tốc độ đánh và tốc độ hồi kỹ năng, và thời gian chờ đặt giảm {3} vòng. Thêm một Khỉ Ninja {2} vào Đội Hình
+E09103	Đinh Bắn Lừa {0}
+E09104	Đạn Máy Bắn Đinh nảy bật khỏi vật cản. Tầm và thời gian tồn tại của đạn tăng {0}%. Thêm một Máy Bắn Đinh {1} vào Đội Hình
+E09105	Thống Nhất {0}
+E09106	Khỉ Cơ Bản giờ được tính là mọi nhóm Khỉ. Tầm đánh Khỉ Cơ Bản giảm {0}%. Khỉ không thuộc Cơ Bản gây ít sát thương hơn {1}% và nâng cấp đắt hơn {2}%
+E09107	Zig Rồi Zag {0}
+E09108	Mọi Khỉ Quân Sự bắn theo kiểu Zig Zag. Đạn bay chậm hơn {0}%, nhưng tốc độ đánh nhanh hơn {1}%
+E09109	Thú Dữ Cùng Đường {0}
+E09110	Khỉ Thuần Thú cấp 3 trở lên thêm {0}% tầm, và tấn công càng nhanh khi càng nhiều Bloon trong bán kính (tối đa {1}%). Thêm một Khỉ Thuần Thú {2} vào Đội Hình
+E09111	Thần Linh Can Thiệp {0}
+E09112	Siêu Khỉ và Adora có 1 trên {0} cơ hội trừng phạt Bloon nhân danh Thần Mặt Trời với sát thương x{1}. Thêm một Siêu Khỉ 0-0-0 vào Đội Hình
+E09113	Ảo Ảnh Fata Morgana {0}
+E09114	Khỉ Người Cá tăng {0}% tầm, xuyên, thời gian tồn tại đạn và tốc độ hồi kỹ năng. Đạn Khỉ Người Cá phản xạ khỏi mép bản đồ. Thêm một Khỉ Người Cá {1} vào Đội Hình
+E09115	Lớn Lên Đều Đặn {0}
+E09116	Khỉ Druid tấn công chậm hơn {0}%, nhưng mỗi vòng sát thương Khỉ Druid tăng {1}, kể cả Khỉ Druid đặt sau! Thêm một Khỉ Druid {2} vào Đội Hình
+E09117	Chuyên Gia Cơ Bản {0}
+E09118	Khỉ Cơ Bản tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng. Mọi nhóm Khỉ khác bị giảm {1}% xuyên và tốc độ hồi kỹ năng
+E09119	Chậm Mà Chắc {0}
+E09120	Sát thương Khỉ tăng {0}%. Trong 20 giây đầu mỗi vòng, mọi Khỉ tấn công chậm hơn {1}%
+E09121	Khởi Đầu Mạnh Mẽ {0}
+E09122	Trong 20 giây đầu mỗi vòng, Khỉ tấn công nhanh hơn {0}%
+E09123	Chuyên Gia Hỗ Trợ {0}
+E09124	Khỉ Hỗ Trợ tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng. Mọi nhóm Khỉ khác bị giảm {1}% xuyên và tốc độ hồi kỹ năng
+E09125	Những Anh Hùng Thầm Lặng {0}
+E09126	Đòn đánh từ Khỉ Hỗ Trợ Cấp 3 trở lên có cơ hội bung thành vòng đinh, mỗi đinh gây {0} sát thương lên {1} Bloon
+E09127	Lựa Chọn Dồi Dào {0}
+E09128	Nhận thêm {0} lựa chọn khi chọn Tăng Cường, Bảo Vật, hoặc Khỉ mới
+E09129	Đủ Rồi Làm Ơn {0}
+E09130	Cấm một Khỉ xuất hiện làm lựa chọn Khỉ Tức Thì trong phần còn lại của chiến dịch. Tùy chọn Cấm xuất hiện lần tới khi được chọn Khỉ Tức Thì. Bảo Vật này chỉ có {0} lượt và bị Trục Xuất sau khi dùng
+E09131	Chơi Lại Thần Thánh {0}
+E09132	Cho {0} lượt đổi lựa chọn Bảo Vật sau khi vượt ô có thưởng. Lượt đổi bị tiêu hao khi dùng và không hồi lại
+E09133	Kỹ Năng Tuyệt Đối {0}
+E09134	Khỉ tấn công chậm hơn {0}%, nhưng thời gian hồi kỹ năng nhanh hơn {1}%
+E09135	Va Chạm Chí Mạng {0}
+E09136	Khỉ Súng Cối Cấp 3 trở lên có 1 trên {0} cơ hội Chí Mạng gây {1}% sát thương. Thêm một Khỉ Súng Cối {2} vào Đội Hình
+E09137	Gai Phình To {0}
+E09138	Xưởng Gai tấn công chậm một nửa, nhưng thêm {0}% xuyên. Thêm một Xưởng Gai {1} vào Đội Hình
+E09139	Lượn Sóng Lắc Lư {0}
+E09140	Khỉ Trực Thăng tấn công nhanh hơn {0}% và bắn theo kiểu lắc lư kỳ quặc. Thêm một Khỉ Trực Thăng {1} vào Đội Hình
+E09141	Di Động {0}
+E09142	Cho {0} Hồ Di Động và Phao Nổi mỗi ô
+E09143	Thần Tốc Toàn Tháp {0}
+E09144	Mọi Khỉ tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09145	Chính Xác Toàn Tháp {0}
+E09146	Tăng sát thương mọi Khỉ {0}%, và giảm độ tản đạn {1}%
+E09147	Cảm Hứng Toàn Tháp {0}
+E09148	Mọi Khỉ thêm {0}% xuyên, và thêm {1}% tầm
+E09149	Thần Tốc Phép Thuật {0}
+E09150	Khỉ Phép Thuật tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09151	Chính Xác Phép Thuật {0}
+E09152	Tăng sát thương Khỉ Phép Thuật {0}%, và giảm độ tản đạn {1}%
+E09153	Cảm Hứng Phép Thuật {0}
+E09154	Khỉ Phép Thuật thêm {0}% xuyên, và thêm {1}% tầm
+E09155	Thần Tốc Quân Sự {0}
+E09156	Khỉ Quân Sự tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09157	Chính Xác Quân Sự {0}
+E09158	Tăng sát thương Khỉ Quân Sự {0}%, và giảm độ tản đạn {1}%
+E09159	Cảm Hứng Quân Sự {0}
+E09160	Khỉ Quân Sự thêm {0}% xuyên, và thêm {1}% tầm
+E09161	Thần Tốc Cơ Bản {0}
+E09162	Khỉ Cơ Bản tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09163	Chính Xác Cơ Bản {0}
+E09164	Tăng sát thương Khỉ Cơ Bản {0}%, và giảm độ tản đạn {1}%
+E09165	Cảm Hứng Cơ Bản {0}
+E09166	Khỉ Cơ Bản thêm {0}% xuyên, và thêm {1}% tầm
+E09167	Thần Tốc Hỗ Trợ {0}
+E09168	Khỉ Hỗ Trợ tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09169	Chính Xác Hỗ Trợ {0}
+E09170	Tăng sát thương Khỉ Hỗ Trợ {0}%, và giảm độ tản đạn {1}%
+E09171	Cảm Hứng Hỗ Trợ {0}
+E09172	Khỉ Hỗ Trợ thêm {0}% xuyên, và thêm {1}% tầm
+E09173	Ăn Miếng Trả Miếng {0}
+E09174	Mọi Khỉ tấn công nhanh hơn {0}%. Bloon di chuyển nhanh hơn {1}% khi trong tầm của Khỉ
+E09175	Lắm Thầy Thối Ma {0}
+E09176	Khỉ Quân Sự tấn công nhanh hơn {0}%, nhưng chậm hơn {1}% cho mỗi Khỉ Quân Sự được đặt
+E09177	Như Có Phép Màu {0}
+E09178	Tốc độ đánh của Khỉ Phép Thuật Cấp 5 giảm một nửa, nhưng mọi Khỉ trong bán kính của chúng gây thêm {0}% sát thương lên Bloon lớp MOAB. Khỉ không thuộc Phép Thuật có {1}% cơ hội phóng Tia Bí Thuật ngược lại khi đạn hết hạn
+E09179	Điệp Viên Tình Báo {0}
+E09180	Anh Hùng cho Khỉ gần đó cường hóa Cục Tình Báo Khỉ (đánh được mọi loại Bloon) nhưng những khỉ đó tấn công chậm hơn {0}%
+E09181	Kinh Tế Bùng Nổ {0}
+E09182	Khi bán Khỉ Hỗ Trợ, một vụ nổ diện rộng gây {0} sát thương lên mọi Bloon gần đó. Thời gian chờ đặt Xưởng Gai, Khỉ Kỹ Sư và Khỉ Thuần Thú giảm {1} vòng
+E09183	Trượt Vỏ Chuối {0}
+E09184	Benjamin và Trang Trại Chuối làm chậm Bloon trong bán kính {0}%. Tầm của Benjamin tăng gấp đôi. Thêm một Trang Trại Chuối {1} vào Đội Hình
+E09185	Tinh Thần Phiêu Lưu {0}
+E09186	XP cuối vòng của Anh Hùng tăng {0}% và tốc độ đánh của Anh Hùng tăng {1}%
+E09187	Lốc Xoáy Huyền Bí {0}
+E09188	Xuyên và thời gian tồn tại đạn của Khỉ Phép Thuật tăng {0}% và đạn bị kéo vào quỹ đạo quanh Khỉ
+E09189	Discord {0}
+E09190	Khỉ Quân Sự cấp 2 trở lên gây thêm {0}% sát thương và thêm {1}% xuyên. Đạn bay chẳng phối hợp gì, mang chút hỗn loạn tới chiến trường.
+E09191	Phong Thái Tướng Quân {0}
+E09192	Bán kính Anh Hùng giảm 20%. Mọi Khỉ trong bán kính gây thêm {0}% sát thương lên Bloon lớp MOAB và phát hiện được Ngụy Trang
+E09193	Lưỡi Kiếm Anh Hùng {0}
+E09194	Khi đạn của Anh Hùng hết hạn có cơ hội phóng ra kiếm tự tìm mục tiêu gây {0} sát thương. Mọi Khỉ thêm {1}% xuyên
+E09195	Phép Thuật Cải Tiến {0}
+E09196	Khỉ Phép Thuật nâng cấp nhánh giữa cấp 4 tấn công chậm hơn {0}% và hồi kỹ năng nhanh hơn {1}%. Nâng cấp rẻ hơn {2}% cho Khỉ Phép Thuật x-3-x
+E09197	Quạ Tinh Mắt {0}
+E09198	Khỉ Hải Tặc Tổ Quạ giảm {0}% tầm nhưng cho Khỉ trong bán kính phát hiện Ngụy Trang. Thêm một Khỉ Hải Tặc {1} vào Đội Hình
+E09199	Bản Năng Nguyên Thủy {0}
+E09200	Khỉ Cơ Bản tấn công nhanh hơn {0}% khi đặt ưu tiên mục tiêu 'Gần'
+E09201	Bước Nhảy Lượng Tử {0}
+E09202	Với Anh Hùng và Khỉ tới cấp {0}, tốc độ đạn giảm 95%, nhưng công nghệ lượng tử đưa hầu hết đạn tới mục tiêu ngay lập tức! (kết quả có thể khác nhau)
+E09203	Thêm Chất Bảo Quản {0}
+E09204	Thời gian tồn tại đạn tăng {0}% và sẽ nảy khỏi mép bản đồ
+E09205	Vác Gậy Lớn {0}
+E09206	Cho {0} Khỉ Hang Động mỗi ô
+E09207	Cá Bùng Nổ {0}
+E09208	Đòn của Pháo Bom, Khỉ Súng Cối, Khỉ Băng, Khỉ Bắn Keo và Trang Trại Chuối Cấp 3 trở lên có cơ hội thả bầy cá, mỗi con gây {0} sát thương lên {1} Bloon
+E09209	Nghĩa Vụ Quân Sự {0}
+E09210	Khỉ Quân Sự được tính là mọi nhóm. Tầm Khỉ Quân Sự giảm {0}%. Khỉ không thuộc Quân Sự gây ít sát thương hơn {1}% và nâng cấp đắt hơn {2}%
+E09211	Học Viện Khỉ {0}
+E09212	Khỉ Phép Thuật được tính là mọi nhóm. Tầm Khỉ Phép Thuật giảm {0}%. Khỉ không thuộc Phép Thuật gây ít sát thương hơn {1}% và nâng cấp đắt hơn {2}%
+E09213	Bậc Thầy Đa Năng {0}
+E09214	Khỉ Hỗ Trợ được tính là mọi nhóm. Tầm Khỉ Hỗ Trợ giảm {0}%. Khỉ không thuộc Hỗ Trợ gây ít sát thương hơn {1}% và nâng cấp đắt hơn {2}%
+E09215	Nổ Keo {0}
+E09216	Khi Bloon dính keo bị bắn nổ bằng sát thương nổ, keo văng tung tóe quanh Bloon với {0} xuyên
+E09217	Kỹ Năng Bẩm Sinh {0}
+E09218	Mọi kỹ năng tự động kích hoạt khi sẵn sàng. Thời gian hồi kỹ năng chậm hơn {0}%
+E09219	Tiền Lẻ Thêm {0}
+E09220	Bắt đầu với thêm {0} tiền. Nhận thêm {1} tiền cuối mỗi vòng. Tiền do Khỉ tạo ra giảm {2}%
+E09221	Đội Quân Một Khỉ
+E09222	Anh Hùng được tính là mọi nhóm, gây sát thương x2 lên Trùm và nhìn thấy ngụy trang. Anh Hùng nhận ít XP hơn 1000% và Khỉ không phải Anh Hùng không gây sát thương trúng đòn.
+E09223	Triệu Hồi Battle Cat {0}
+E09224	Cho {0} vật phẩm Battle Cat mỗi ô
+E09225	Vịt Tận Thế {0}
+E09226	Pat Fusty và Khỉ Hỗ Trợ có cơ hội hiếm thả một chú Vịt ra chơi với Bloon. Vịt có {0} xuyên và gây {1} sát thương
+E09227	Bạn Sẽ Tiến Xa {0}
+E09228	Vật Phẩm được tính là nhóm Hỗ Trợ. Vật Phẩm tấn công nhanh hơn {0}% và gây thêm {1}% sát thương
+E09229	Lên Trực Thăng Mau {0}
+E09230	Khỉ Trực Thăng tích được tới 3 lượt kỹ năng. Xuyên và tốc độ hồi kỹ năng của Khỉ Trực Thăng chính tăng {0}%. Thêm một Khỉ Trực Thăng {1} vào Đội Hình
+E09231	Mùa Hè Vui Vẻ {0}
+E09232	Đô Đốc Brickell cùng Khỉ Hải Tặc và Tàu Ngầm Khỉ cấp 2 trở xuống có cơ hội hiếm thu hút những Khỉ đầy hứng khởi mùa hè, đẩy Bloon lùi tới {0} dọc đường. Thêm một Khỉ Hải Tặc {1} vào Đội Hình
+E09233	Mắt Diều Hâu {0}
+E09234	Mọi Khỉ thêm {0}% tầm. Đạn tồn tại lâu hơn {1}% và độ tản đạn giảm về 0
+E09235	Ngươi Không Được Qua {0}
+E09236	Bom Xăng của Gwendolin và Tường Lửa của Khỉ Phù Thủy có cơ hội triệu hồi một Balfrog phù du. Balfrog có {0} xuyên và gây {1} sát thương lên mọi Bloon cố vượt qua. Thêm một Khỉ Phù Thủy {2} vào Đội Hình
+E09237	Cảm Hứng Cơ Bản Cao Cấp {0}
+E09238	Khỉ Cơ Bản thêm {0}% xuyên, và thêm {1}% tầm đánh
+E09239	Chính Xác Cơ Bản Cao Cấp {0}
+E09240	Khỉ Cơ Bản gây thêm {0}% sát thương và giảm {1}% độ tản đạn
+E09241	Thần Tốc Cơ Bản Cao Cấp {0}
+E09242	Khỉ Cơ Bản tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09243	Cảm Hứng Quân Sự Tinh Nhuệ {0}
+E09244	Khỉ Quân Sự thêm {0}% xuyên, và thêm {1}% tầm đánh
+E09245	Chính Xác Quân Sự Tinh Nhuệ {0}
+E09246	Khỉ Quân Sự gây thêm {0}% sát thương và giảm {1}% độ tản đạn
+E09247	Thần Tốc Quân Sự Tinh Nhuệ {0}
+E09248	Khỉ Quân Sự tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09249	Cảm Hứng Phép Thuật Vĩ Đại {0}
+E09250	Khỉ Phép Thuật thêm {0}% xuyên, và thêm {1}% tầm đánh
+E09251	Chính Xác Phép Thuật Vĩ Đại {0}
+E09252	Khỉ Phép Thuật gây thêm {0}% sát thương và giảm {1}% độ tản đạn
+E09253	Thần Tốc Phép Thuật Vĩ Đại {0}
+E09254	Khỉ Phép Thuật tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09255	Cảm Hứng Hỗ Trợ Hạng Nhất {0}
+E09256	Khỉ Hỗ Trợ thêm {0}% xuyên, và thêm {1}% tầm đánh
+E09257	Chính Xác Hỗ Trợ Hạng Nhất {0}
+E09258	Khỉ Hỗ Trợ gây thêm {0}% sát thương và giảm {1}% độ tản đạn
+E09259	Thần Tốc Hỗ Trợ Hạng Nhất {0}
+E09260	Khỉ Hỗ Trợ tăng {0}% tốc độ đánh và tốc độ hồi kỹ năng, và tốc độ đạn tăng {1}%
+E09261	Chuyên Môn Anh Hùng {0}
+E09262	Anh Hùng được gán nhóm và nhận ít XP hơn {0}%. Cơ Bản: Quincy, Gwendolin, Pat, Sauda. Quân Sự: Striker, Churchill, Brickell. Phép Thuật: Obyn, Ezili, Adora, Psi, Corvus. Hỗ Trợ: Benjamin, Geraldo, Etienne, Rosalia, Silas, Dan D'Monke
+E09263	Cái Quái Gì Thế {0}
+E09264	Mọi đòn của Khỉ Cao Bồi có cơ hội nhỏ làm choáng, đóng băng và dính keo Bloon. Khỉ Cao Bồi tới 5-5-2 có thể bắn thêm tối đa 3 phát {0} sát thương, mỗi phát {1}% cơ hội. Thêm một Khỉ Cao Bồi {2} vào Đội Hình
+E09265	Con Bài Mặc Cả {0}
+E09266	Giá đổi Tăng Cường giảm {0}%. Bảo Vật này có giá trị x{1} với Thương Nhân
+E09267	Trung Tâm Vật Phẩm {0}
+E09268	Vật Phẩm được tính là nhóm Hỗ Trợ. Tốc độ đánh của Vật Phẩm tăng {0}% và sát thương tăng {1}%
+E09269	Máy Phát Pháo Kích Khỉ Chớp Nhoáng {0}
+E09270	Nhận {0} Đèn Hiệu Siêu Khỉ
+E09271	Tinh Hoa Diamondback
+E09272	Đạn của Khỉ Cấp {0} và Anh Hùng cấp {1} có thể đánh trúng lại Bloon sau {2} giây, và đạn bay với tốc độ {3}.
